@@ -1,1 +1,0 @@
-Banco de señales para estudiantes de carreras de Salud
