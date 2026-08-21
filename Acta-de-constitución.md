@@ -69,20 +69,12 @@ El proyecto:
 
 # 8. Entregables clave
 Entregables
-1. Acta de Constitución del Proyecto.
-2. Plan para la Dirección del Proyecto.
-3. Documentación de requisitos.
-4. Diseño/prototipo de la plataforma.
-5. Arquitectura del sistema.
-6. Plataforma web funcional.
-7. Módulo de consulta y búsqueda de señales.
-8. Módulo de visualización de señales.
-9. Módulo de gestión de señales y metadatos.
-10. Módulo de usuarios y control de acceso.
-11. Mecanismo de descarga de señales.
-12. Plan y resultados de pruebas.
-13. Documentación técnica y manual de usuario.
-14. Versión final validada del sistema.
+
+Módulo de consulta y búsqueda de señales.
+Módulo de visualización de señales.
+Módulo de gestión de señales y metadatos.
+Módulo de usuarios y control de acceso.
+Mecanismo de descarga de señales.
 
 # 9. Riesgos generales
 | ID | Categoría | Riesgo |
