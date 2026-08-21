@@ -23,20 +23,11 @@ Asimismo, los responsables del Banco de Señales necesitan disponer de un mecani
 # 5. Requisitos de alto nivel
 **Requisitos funcionales de alto nivel**
 
-### RF01 — Consulta de señales
-El sistema deberá permitir consultar y explorar las señales disponibles en el Banco de Señales.
-### RF02 — Búsqueda y filtrado
-El sistema deberá permitir localizar señales mediante criterios de búsqueda y/o filtrado definidos para el banco.
-### RF03 — Visualización
-El sistema deberá permitir visualizar las señales compatibles directamente desde el navegador.
-### RF04 — Descarga
-El sistema deberá permitir descargar el archivo original de una señal cuando el usuario lo requiera.
-### RF05 — Alta de señales
-El sistema deberá permitir a los usuarios autorizados incorporar nuevas señales al banco.
-### RF06 — Gestión de metadatos
-El sistema deberá permitir registrar y administrar la información asociada a cada señal.
-### RF07 — Gestión de usuarios
-El sistema deberá permitir gestionar los usuarios y sus permisos de acuerdo con los roles definidos.
+* **Gestión del catálogo y exploración:** El sistema centralizará el repositorio de señales, permitiendo la búsqueda, filtrado por criterios específicos y la exploración del catálogo disponible.
+* **Visualización y acceso a datos:** La plataforma proveerá herramientas para la previsualización directa de señales compatibles en el navegador y la descarga de los archivos fuente originales.
+* **Administración de contenidos:** El sistema habilitará la carga de nuevas señales y la administración integral de sus metadatos asociados por parte de usuarios autorizados.
+* **Seguridad y control de acceso:** La solución integrará la administración de identidades, autenticación y asignación de permisos según los roles operativos definidos.
+
 
 **Requisitos no funcionales de alto nivel**
 
