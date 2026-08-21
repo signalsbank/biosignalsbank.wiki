@@ -10,7 +10,6 @@ Los estudiantes y docentes de Bioingeniería necesitan acceder de manera sencill
 Asimismo, los responsables del Banco de Señales necesitan disponer de un mecanismo organizado para incorporar y administrar nuevas señales y su información asociada.
 
 # 4. Objetivos medibles y criterios de éxito
-
 | Concepto | Objetivo | Criterio de éxito |
 | :--- | :--- | :--- |
 | **Acceso a señales** | Permitir que los usuarios puedan consultar las señales disponibles desde una interfaz web. | Los usuarios pueden localizar y acceder a una señal desde el navegador sin necesidad de utilizar herramientas externas para su visualización básica. |
@@ -22,6 +21,7 @@ Asimismo, los responsables del Banco de Señales necesitan disponer de un mecani
 
 # 5. Requisitos de alto nivel
 ## Requisitos funcionales de alto nivel
+
 ### RF01 — Consulta de señales
 El sistema deberá permitir consultar y explorar las señales disponibles en el Banco de Señales.
 ### RF02 — Búsqueda y filtrado
@@ -36,7 +36,9 @@ El sistema deberá permitir a los usuarios autorizados incorporar nuevas señale
 El sistema deberá permitir registrar y administrar la información asociada a cada señal.
 ### RF07 — Gestión de usuarios
 El sistema deberá permitir gestionar los usuarios y sus permisos de acuerdo con los roles definidos.
+
 ## Requisitos no funcionales de alto nivel
+
 ### RNF01 — Usabilidad
 La plataforma deberá presentar una interfaz sencilla e intuitiva para estudiantes y docentes.
 ### RNF02 — Responsive
@@ -57,7 +59,6 @@ El sistema busca facilitar el acceso a los recursos utilizados durante la cursad
 
 # 7. Límites del proyecto
 El proyecto:
-
 * no contempla la adquisición de señales directamente desde equipamiento médico;
 * no interactuará directamente con dispositivos o máquinas utilizadas para obtener señales biomédicas;
 * se limitará a la gestión, consulta, visualización y descarga de señales que ya se encuentren disponibles;
@@ -84,7 +85,6 @@ Entregables
 14. Versión final validada del sistema.
 
 # 9. Riesgos generales
-
 | ID | Categoría | Riesgo |
 | :--- | :--- | :--- |
 | R001 | Datos/seguridad | Las señales podrían contener información sensible o restricciones de uso que impidan su publicación o acceso general. |
@@ -97,7 +97,6 @@ Entregables
 | R008 | Infraestructura | El almacenamiento y/o infraestructura requerida podría superar los recursos gratuitos disponibles. |
 
 # 10. Cronograma de hitos
-
 | Hito | Plazo esperado |
 | :--- | :--- |
 | Aprobación del Acta de Constitución | Semana 1 |
