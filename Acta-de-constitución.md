@@ -20,7 +20,7 @@ Asimismo, los responsables del Banco de Señales necesitan disponer de un mecani
 | **Seguridad** | Proteger el acceso y la gestión de las señales y de la información asociada. | Las funcionalidades de administración solamente están disponibles para usuarios autorizados y se aplican los controles de acceso definidos. |
 
 # 5. Requisitos de alto nivel
-## Requisitos funcionales de alto nivel
+**Requisitos funcionales de alto nivel**
 
 ### RF01 — Consulta de señales
 El sistema deberá permitir consultar y explorar las señales disponibles en el Banco de Señales.
@@ -37,7 +37,7 @@ El sistema deberá permitir registrar y administrar la información asociada a c
 ### RF07 — Gestión de usuarios
 El sistema deberá permitir gestionar los usuarios y sus permisos de acuerdo con los roles definidos.
 
-## Requisitos no funcionales de alto nivel
+**Requisitos no funcionales de alto nivel**
 
 ### RNF01 — Usabilidad
 La plataforma deberá presentar una interfaz sencilla e intuitiva para estudiantes y docentes.
@@ -116,9 +116,9 @@ Entregables
 No se dispone de un presupuesto financiero específico preaprobado para el proyecto. Inicialmente se prevé utilizar herramientas y servicios gratuitos o disponibles para fines educativos. Cualquier necesidad de contratación de servicios pagos deberá ser evaluada y aprobada por el patrocinador correspondiente.
 
 # 12. Director del proyecto
-Nombre: Mateo Astudillo
+**Nombre:** Mateo Astudillo
 
-## Responsabilidades:
+**Responsabilidades:**
 * Coordinar la planificación general del proyecto.
 * Organizar actividades, tiempos y entregables.
 * Coordinar el trabajo del equipo.
@@ -128,7 +128,7 @@ Nombre: Mateo Astudillo
 * Coordinar la gestión de riesgos y cambios.
 * Mantener actualizada la documentación principal del proyecto.
 
-## Nivel de autoridad
+**Nivel de autoridad**
 El Director del Proyecto posee autoridad para organizar y asignar tareas dentro del equipo, coordinar las actividades y tomar decisiones operativas relacionadas con la ejecución del proyecto. Los cambios significativos que afecten el alcance, cronograma, presupuesto o los objetivos del proyecto deberán ser elevados al patrocinador para su aprobación.
 
 # 13. Patrocinador
@@ -136,14 +136,14 @@ Patrocinador: A definir.
 
 # 14. Interesados clave
 
-## Interesados primarios
+**Interesados primarios**
 * Estudiantes de Bioingeniería.
 * Docentes de Bioingeniería.
 * Responsables del Banco de Señales.
 * Director del Proyecto.
 * Equipo de desarrollo.
 
-## Interesados secundarios
+**Interesados secundarios**
 * Autoridades de la carrera.
 * Facultad/departamento/institución.
 * Área de infraestructura tecnológica.
@@ -154,7 +154,7 @@ Patrocinador: A definir.
 
 El proyecto será considerado exitoso cuando la plataforma cumpla con los requisitos de alto nivel establecidos, las funcionalidades principales se encuentren implementadas y validadas, las pruebas definidas hayan sido satisfactorias y los representantes designados de los usuarios validen que la solución responde a las necesidades identificadas.
 
-## Criterios mínimos
+**Criterios mínimos**
 * Consulta de señales funcional.
 * Visualización funcional.
 * Descarga funcional.
@@ -165,7 +165,7 @@ El proyecto será considerado exitoso cuando la plataforma cumpla con los requis
 * Documentación entregada.
 * Validación por parte del patrocinador/representante del cliente.
 
-## Quién decide
+**Quién decide**
 El patrocinador o representante autorizado de Bioingeniería será responsable de determinar la aceptación del proyecto.
 
 # 16. Criterios de salida
@@ -179,16 +179,3 @@ El proyecto podrá cerrarse cuando:
 * el patrocinador haya aprobado formalmente el producto;
 * se hayan documentado las lecciones aprendidas;
 * se haya realizado la reunión de cierre.
-
-
-***
-
-Solución al problema de los estudiantes de salud a la hora de analizar señales médicas (electrocardiogramas, etc.)
-# Objetivos
-# Interesados Clave
-estudiantes de carreras afines a la salud
-# Riesgos
-# Hitos principales
-* Visualizar señales
-# Recursos y presupuesto
-# Criterios de Éxito
