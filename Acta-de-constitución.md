@@ -1,11 +1,11 @@
 # 1. Nombre del proyecto
-Plataforma Web para la Gestión y Visualización del Banco de Señales de Bioingeniería
+Plataforma Web para la Gestión y Visualización del Banco de Señales
 
 # 2. Propósito del proyecto
 Facilitar el acceso, consulta y visualización de señales utilizadas con fines académicos por estudiantes y docentes de carreras afines a salud y relacionadas, mediante una plataforma web que permita interactuar con dichas señales desde un navegador, reduciendo la necesidad de descargar archivos y utilizar herramientas de software específicas para su visualización.
 
 # 3. Necesidades del cliente
-Los estudiantes y docentes de Bioingeniería necesitan acceder de manera sencilla y rápida a las señales disponibles en el Banco de Señales para utilizarlas durante actividades académicas. Actualmente, la visualización de determinados archivos puede requerir herramientas específicas y la descarga previa de los datos, lo que dificulta su consulta y utilización durante la cursada.
+Los estudiantes y docentes necesitan acceder de manera sencilla y rápida a las señales disponibles en el Banco de Señales para utilizarlas durante actividades académicas. Actualmente, la visualización de determinados archivos puede requerir herramientas específicas y la descarga previa de los datos, lo que dificulta su consulta y utilización durante la cursada.
 
 Asimismo, los responsables del Banco de Señales necesitan disponer de un mecanismo organizado para incorporar y administrar nuevas señales y su información asociada.
 
@@ -51,7 +51,7 @@ La plataforma deberá encontrarse disponible para los usuarios durante los perí
 La plataforma deberá proporcionar tiempos de respuesta adecuados para las operaciones de consulta y visualización, de acuerdo con las características de las señales y la infraestructura disponible.
 
 # 6. Descripción de alto nivel
-El proyecto consiste en desarrollar una plataforma web orientada a la consulta, gestión y visualización de señales pertenecientes al Banco de Señales utilizado con fines académicos por estudiantes y docentes de Bioingeniería.
+El proyecto consiste en desarrollar una plataforma web orientada a la consulta, gestión y visualización de señales pertenecientes al Banco de Señales utilizado con fines académicos por estudiantes y docentes de carreras afines a la salud.
 
 La plataforma permitirá explorar las señales disponibles, consultar información asociada, visualizar las señales directamente desde un navegador y descargar los archivos originales cuando sea necesario. Asimismo, contará con funcionalidades de administración que permitirán a usuarios autorizados incorporar nuevas señales y gestionar la información asociada.
 
@@ -137,8 +137,8 @@ Patrocinador: A definir.
 # 14. Interesados clave
 
 **Interesados primarios**
-* Estudiantes de Bioingeniería.
-* Docentes de Bioingeniería.
+* Estudiantes de carreras afines a la salud.
+* Docentes de carreras afines a la salud.
 * Responsables del Banco de Señales.
 * Director del Proyecto.
 * Equipo de desarrollo.
@@ -166,7 +166,7 @@ El proyecto será considerado exitoso cuando la plataforma cumpla con los requis
 * Validación por parte del patrocinador/representante del cliente.
 
 **Quién decide**
-El patrocinador o representante autorizado de Bioingeniería será responsable de determinar la aceptación del proyecto.
+El patrocinador o representante autorizado será responsable de determinar la aceptación del proyecto.
 
 # 16. Criterios de salida
 El proyecto podrá cerrarse cuando:
