@@ -1,11 +1,11 @@
-# 1. Nombre del proyecto
-Plataforma Web para la Gestión y Visualización del Banco de Señales de Bioingeniería
+# 1. Banco de señales
+Plataforma web para la gestión y visualización de señales biomédicas
 
 # 2. Propósito del proyecto
-Facilitar el acceso, consulta y visualización de señales utilizadas con fines académicos por estudiantes y docentes de carreras afines a salud y relacionadas, mediante una plataforma web que permita interactuar con dichas señales desde un navegador, reduciendo la necesidad de descargar archivos y utilizar herramientas de software específicas para su visualización.
+Facilitar el acceso, consulta y visualización de señales biomédicas utilizadas con fines académicos por estudiantes y docentes de carreras afines a salud y relacionadas, mediante una plataforma web que permita interactuar con dichas señales desde un navegador, reduciendo la necesidad de descargar archivos y utilizar herramientas de software específicas para su visualización.
 
 # 3. Necesidades del cliente
-Los estudiantes y docentes de Bioingeniería necesitan acceder de manera sencilla y rápida a las señales disponibles en el Banco de Señales para utilizarlas durante actividades académicas. Actualmente, la visualización de determinados archivos puede requerir herramientas específicas y la descarga previa de los datos, lo que dificulta su consulta y utilización durante la cursada.
+Los estudiantes y docentes de carreras afines a la salud necesitan acceder de manera sencilla y rápida a las señales disponibles en el Banco de Señales para utilizarlas durante actividades académicas. Actualmente, la visualización de determinados archivos puede requerir herramientas específicas y la descarga previa de los datos, lo que dificulta su consulta y utilización durante la cursada.
 
 Asimismo, los responsables del Banco de Señales necesitan disponer de un mecanismo organizado para incorporar y administrar nuevas señales y su información asociada.
 
