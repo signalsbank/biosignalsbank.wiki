@@ -118,16 +118,10 @@ Patrocinador: A definir.
 # 14. Interesados clave
 
 **Interesados primarios**
-* Estudiantes de Bioingeniería.
-* Docentes de Bioingeniería.
-* Responsables del Banco de Señales.
-* Director del Proyecto.
-* Equipo de desarrollo.
+* Estudiantes y docentes de carreras afines a la salud
 
 **Interesados secundarios**
-* Autoridades de la carrera.
-* Facultad/departamento/institución.
-* Área de infraestructura tecnológica.
+* Autoridades de la universidad
 * Posibles patrocinadores.
 * Otras carreras que puedan utilizar las señales.
 
