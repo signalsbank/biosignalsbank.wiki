@@ -7,7 +7,10 @@ Facilitar el acceso, consulta y visualización de señales biomédicas utilizada
 # 3. Necesidades del cliente
 * Los estudiantes y docentes de carreras afines a la salud necesitan acceder a las señales biomédicas para utilizarlas durante actividades académicas.
 
-# 4. Objetivos medibles y criterios de éxito
+# 4. Restricciones del proyecto
+* Falto
+
+# 5. Objetivos medibles y criterios de éxito
 | Concepto | Objetivo | Criterio de éxito |
 | :--- | :--- | :--- |
 | **Acceso a señales** | Permitir que los usuarios puedan consultar las señales disponibles desde una interfaz web. | Los usuarios pueden localizar y acceder a una señal desde el navegador sin necesidad de utilizar herramientas externas para su visualización básica. |
@@ -17,7 +20,7 @@ Facilitar el acceso, consulta y visualización de señales biomédicas utilizada
 | **Usabilidad** | Proporcionar una interfaz sencilla y accesible para estudiantes y docentes. | Los usuarios objetivo pueden realizar las operaciones principales sin asistencia técnica y completar las tareas definidas durante las pruebas de usabilidad. |
 | **Seguridad** | Proteger el acceso y la gestión de las señales y de la información asociada. | Las funcionalidades de administración solamente están disponibles para usuarios autorizados y se aplican los controles de acceso definidos. |
 
-# 5. Requisitos de alto nivel
+# 6. Requisitos de alto nivel
 **Requisitos funcionales de alto nivel**
 
 * **Gestión del catálogo y exploración:** El sistema centralizará el repositorio de señales, permitiendo la búsqueda, filtrado por criterios específicos y la exploración del catálogo disponible.
@@ -39,14 +42,14 @@ La plataforma deberá encontrarse disponible para los usuarios durante los perí
 ### RNF05 — Rendimiento
 La plataforma deberá proporcionar tiempos de respuesta adecuados para las operaciones de consulta y visualización, de acuerdo con las características de las señales y la infraestructura disponible.
 
-# 6. Descripción de alto nivel
+# 7. Descripción de alto nivel
 El proyecto consiste en desarrollar una plataforma web orientada a la consulta, gestión y visualización de señales pertenecientes al Banco de Señales utilizado con fines académicos por estudiantes y docentes de Bioingeniería.
 
 La plataforma permitirá explorar las señales disponibles, consultar información asociada, visualizar las señales directamente desde un navegador y descargar los archivos originales cuando sea necesario. Asimismo, contará con funcionalidades de administración que permitirán a usuarios autorizados incorporar nuevas señales y gestionar la información asociada.
 
 El sistema busca facilitar el acceso a los recursos utilizados durante la cursada, reducir la dependencia de herramientas externas para la visualización de señales y mejorar la experiencia de consulta del Banco de Señales.
 
-# 7. Límites del proyecto
+# 8. Límites del proyecto
 El proyecto:
 * no contempla la adquisición de señales directamente desde equipamiento médico;
 * no interactuará directamente con dispositivos o máquinas utilizadas para obtener señales biomédicas;
@@ -56,7 +59,7 @@ El proyecto:
 * no contempla funcionalidades clínicas ni toma de decisiones médicas;
 * el procesamiento avanzado de señales quedará fuera del alcance inicial, salvo que sea incorporado posteriormente mediante un cambio formal de alcance.
 
-# 8. Entregables clave
+# 9. Entregables clave
 Entregables
 
 Módulo de consulta y búsqueda de señales.
@@ -65,7 +68,7 @@ Módulo de gestión de señales y metadatos.
 Módulo de usuarios y control de acceso.
 Mecanismo de descarga de señales.
 
-# 9. Riesgos generales
+# 10. Riesgos generales
 | ID | Categoría | Riesgo |
 | :--- | :--- | :--- |
 | R001 | Datos/seguridad | Las señales podrían contener información sensible o restricciones de uso que impidan su publicación o acceso general. |
@@ -77,7 +80,7 @@ Mecanismo de descarga de señales.
 | R007 | Recursos | El equipo podría no disponer del tiempo o conocimientos necesarios para implementar determinados componentes del sistema. |
 | R008 | Infraestructura | El almacenamiento y/o infraestructura requerida podría superar los recursos gratuitos disponibles. |
 
-# 10. Cronograma de hitos
+# 11. Cronograma de hitos
 | Hito | Plazo esperado |
 | :--- | :--- |
 | Aprobación del Acta de Constitución | Semana 1 |
@@ -93,10 +96,10 @@ Mecanismo de descarga de señales.
 | Entrega final | Semana 12 |
 | Cierre del proyecto | Semana 13 |
 
-# 11. Recursos financieros preaprobados
+# 12. Recursos financieros preaprobados
 No se dispone de un presupuesto financiero específico preaprobado para el proyecto. Inicialmente se prevé utilizar herramientas y servicios gratuitos o disponibles para fines educativos. Cualquier necesidad de contratación de servicios pagos deberá ser evaluada y aprobada por el patrocinador correspondiente.
 
-# 12. Director del proyecto
+# 13. Director del proyecto
 **Nombre:** Mateo Astudillo
 
 **Responsabilidades:**
@@ -112,10 +115,10 @@ No se dispone de un presupuesto financiero específico preaprobado para el proye
 **Nivel de autoridad**
 El Director del Proyecto posee autoridad para organizar y asignar tareas dentro del equipo, coordinar las actividades y tomar decisiones operativas relacionadas con la ejecución del proyecto. Los cambios significativos que afecten el alcance, cronograma, presupuesto o los objetivos del proyecto deberán ser elevados al patrocinador para su aprobación.
 
-# 13. Patrocinador
+# 14. Patrocinador
 Patrocinador: A definir.
 
-# 14. Interesados clave
+# 15. Interesados clave
 
 **Interesados primarios**
 * Estudiantes y docentes de carreras afines a la salud
@@ -125,7 +128,7 @@ Patrocinador: A definir.
 * Posibles patrocinadores.
 * Otras carreras que puedan utilizar las señales.
 
-# 15. Requisitos de aprobación
+# 16. Requisitos de aprobación
 
 El proyecto será considerado exitoso cuando la plataforma cumpla con los requisitos de alto nivel establecidos, las funcionalidades principales se encuentren implementadas y validadas, las pruebas definidas hayan sido satisfactorias y los representantes designados de los usuarios validen que la solución responde a las necesidades identificadas.
 
@@ -143,7 +146,7 @@ El proyecto será considerado exitoso cuando la plataforma cumpla con los requis
 **Quién decide**
 El patrocinador o representante autorizado de Bioingeniería será responsable de determinar la aceptación del proyecto.
 
-# 16. Criterios de salida
+# 17. Criterios de salida
 El proyecto podrá cerrarse cuando:
 * los entregables definidos hayan sido completados;
 * las funcionalidades principales hayan sido implementadas;
