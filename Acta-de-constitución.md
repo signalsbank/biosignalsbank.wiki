@@ -1,159 +1,79 @@
-# 1. Banco de señales
-Plataforma web para la gestión y visualización de señales biomédicas
+1. Participantes del Proyecto
+Nombre: Banco de Señales
 
-# 2. Propósito del proyecto
-Facilitar el acceso, consulta y visualización de señales biomédicas utilizadas con fines académicos por estudiantes y docentes de carreras afines a salud y relacionadas, mediante una plataforma web que permita interactuar con dichas señales desde un navegador, reduciendo la necesidad de descargar archivos y utilizar herramientas de software específicas para su visualización.
+2. Partes Interesadas
+Patrocinador del Proyecto: Universidad Nacional de Villa Mercedes (UNViMe),
+Clientes: Miembros de la Escuela de ciencias de la salud (ECS) y Escuela de medicina (EM)
+Colaboradores: Estudiantes de Bioingeniería
+Director del Proyecto: Astudillo Mateo
 
-# 3. Necesidades del cliente
-* Los estudiantes y docentes de carreras afines a la salud necesitan acceder a las señales biomédicas para utilizarlas durante actividades académicas.
+Director del Proyecto y Equipo del proyecto
+Director del proyecto: Astudillo, Mateo Tomás
+Asistente del director del proyecto: Ávila Gelbes, Ignacio Nicolás
 
-# 4. Restricciones del proyecto
-* Falto
+3. Equipo del proyecto
+Herrera, Germán Ezequiel
+Mosainer, Martín David
+Chiecher, Eber Blas
+Pereyra, Rocio
 
-# 5. Objetivos medibles y criterios de éxito
-| Concepto | Objetivo | Criterio de éxito |
-| :--- | :--- | :--- |
-| **Acceso a señales** | Permitir que los usuarios puedan consultar las señales disponibles desde una interfaz web. | Los usuarios pueden localizar y acceder a una señal desde el navegador sin necesidad de utilizar herramientas externas para su visualización básica. |
-| **Visualización** | Implementar un mecanismo de visualización de las señales compatible con los formatos definidos para el proyecto. | Las señales incluidas dentro del alcance pueden visualizarse correctamente desde la plataforma. |
-| **Gestión de señales** | Permitir a los usuarios autorizados incorporar y administrar señales y sus metadatos. | Un usuario autorizado puede registrar una nueva señal y consultar/modificar la información permitida sin afectar las señales existentes. |
-| **Descarga** | Mantener la posibilidad de descargar el archivo original cuando el usuario lo necesite. | El usuario puede descargar correctamente la señal seleccionada en su formato original. |
-| **Usabilidad** | Proporcionar una interfaz sencilla y accesible para estudiantes y docentes. | Los usuarios objetivo pueden realizar las operaciones principales sin asistencia técnica y completar las tareas definidas durante las pruebas de usabilidad. |
-| **Seguridad** | Proteger el acceso y la gestión de las señales y de la información asociada. | Las funcionalidades de administración solamente están disponibles para usuarios autorizados y se aplican los controles de acceso definidos. |
+4. Descripción del proyecto
+Finalidad del proyecto: Facilitar el acceso, consulta y visualización de señales biomédicas utilizadas con fines académicos por estudiantes y docentes de carreras afines a salud y relacionadas, mediante una plataforma web que permita interactuar con dichas señales desde un navegador, reduciendo la necesidad de descargar archivos y utilizar herramientas de software específicas para su visualización.
 
-# 6. Requisitos de alto nivel
-**Requisitos funcionales de alto nivel**
+Objetivo 1: Los miembros de las escuelas (ECS) y (EM) deben poder visualizar señales biomédicas desde un dispositivo con acceso a la web, durante su jornada académica (durante su horario de cursada y horarios de estudio en casa) (PREGUNTAR).
 
-* **Gestión del catálogo y exploración:** El sistema centralizará el repositorio de señales, permitiendo la búsqueda, filtrado por criterios específicos y la exploración del catálogo disponible.
-* **Visualización y acceso a datos:** La plataforma proveerá herramientas para la previsualización directa de señales compatibles en el navegador y la descarga de los archivos fuente originales.
-* **Administración de contenidos:** El sistema habilitará la carga de nuevas señales y la administración integral de sus metadatos asociados por parte de usuarios autorizados.
-* **Seguridad y control de acceso:** La solución integrará la administración de identidades, autenticación y asignación de permisos según los roles operativos definidos.
+Objetivo 2: Los miembros de las escuelas (ECS) y (EM) pueden descargar los archivos a su disposición, en formato (EDF) (PREGUNTAR).
 
+Descripción: El equipo de banco de señales (BioSignal) y la Universidad Nacional de Villa Mercedes (UNViMe) identificaron la necesidad de los estudiantes de medicina (EM) y los estudiantes de la salud (ECS) de visualizar señales biomédicas, a través de una entorno web.
 
-**Requisitos no funcionales de alto nivel**
+Alcance:
 
-### RNF01 — Usabilidad
-La plataforma deberá presentar una interfaz sencilla e intuitiva para estudiantes y docentes.
-### RNF02 — Responsive
-La plataforma deberá adaptarse a distintos tamaños de pantalla y dispositivos compatibles.
-### RNF03 — Seguridad
-El sistema deberá restringir las operaciones de administración a usuarios autorizados.
-### RNF04 — Disponibilidad
-La plataforma deberá encontrarse disponible para los usuarios durante los períodos definidos para su utilización académica.
-### RNF05 — Rendimiento
-La plataforma deberá proporcionar tiempos de respuesta adecuados para las operaciones de consulta y visualización, de acuerdo con las características de las señales y la infraestructura disponible.
+No contempla la adquisición de señales directamente desde equipamiento médico;
+No interactuará directamente con dispositivos o máquinas utilizadas para obtener señales biomédicas;
+Se limitará a la gestión, consulta, visualización y descarga de señales que ya se encuentren disponibles;
+No contempla inicialmente el diagnóstico médico basado en las señales;
+No pretende reemplazar herramientas profesionales de análisis biomédico;
+No contempla funcionalidades clínicas ni toma de decisiones médicas;
+El procesamiento avanzado de señales quedará fuera del alcance inicial, salvo que sea incorporado posteriormente mediante un cambio formal de alcance.
+(PREGUNTAR).
+Entregables:
+Módulo de consulta y búsqueda de señales. Módulo de visualización de señales. Módulo de gestión de señales y metadatos. Módulo de usuarios y control de acceso. Mecanismo de descarga de señales.
 
-# 7. Descripción de alto nivel
-El proyecto consiste en desarrollar una plataforma web orientada a la consulta, gestión y visualización de señales pertenecientes al Banco de Señales utilizado con fines académicos por estudiantes y docentes de Bioingeniería.
+Cronograma:
+Fecha de Inicio: 1 de Agosto, 2026
+Fecha de Finalización: 27 de Noviembre, 2026
 
-La plataforma permitirá explorar las señales disponibles, consultar información asociada, visualizar las señales directamente desde un navegador y descargar los archivos originales cuando sea necesario. Asimismo, contará con funcionalidades de administración que permitirán a usuarios autorizados incorporar nuevas señales y gestionar la información asociada.
+Reporte del tiempo: 200h (A definir) (PREGUNTAR) (Posibles Links)
 
-El sistema busca facilitar el acceso a los recursos utilizados durante la cursada, reducir la dependencia de herramientas externas para la visualización de señales y mejorar la experiencia de consulta del Banco de Señales.
+5. Costo Estimado
+Presupuesto: $10000000000000000000
+Link a Presupuesto:
 
-# 8. Límites del proyecto
-El proyecto:
-* no contempla la adquisición de señales directamente desde equipamiento médico;
-* no interactuará directamente con dispositivos o máquinas utilizadas para obtener señales biomédicas;
-* se limitará a la gestión, consulta, visualización y descarga de señales que ya se encuentren disponibles;
-* no contempla inicialmente el diagnóstico médico basado en las señales;
-* no pretende reemplazar herramientas profesionales de análisis biomédico;
-* no contempla funcionalidades clínicas ni toma de decisiones médicas;
-* el procesamiento avanzado de señales quedará fuera del alcance inicial, salvo que sea incorporado posteriormente mediante un cambio formal de alcance.
+6. Cronograma de Hitos
+Hitos del proyecto:
+Link a Cronograma de Hitos:
 
-# 9. Entregables clave
-Entregables
+7. Supuestos, Restricciones, Dependencias, Impactos y Riesgos
+Link a Supuestos:
+Link a Restricciones:
+Link a Riesgos:
+Link a Dependencias:
+Link a Impactos:
 
-Módulo de consulta y búsqueda de señales.
-Módulo de visualización de señales.
-Módulo de gestión de señales y metadatos.
-Módulo de usuarios y control de acceso.
-Mecanismo de descarga de señales.
+8. Nombres y Roles
+Astudillo, Mateo, Director del Proyecto(PM)
+Ávila Gelbes, Ignacio Nicolás, Asistente del Director del Proyecto(Q/A)
+Herrera, Germán Ezequiel, Programador (Developer Senior)
+Mosainer, Martín David, Programador (Aguatero)
+Chiecher, Eber Blas, Programador (Pasante no renumerado)
+Pereyra, Rocio, Programadora (Developer)
 
-# 10. Riesgos generales
-| ID | Categoría | Riesgo |
-| :--- | :--- | :--- |
-| R001 | Datos/seguridad | Las señales podrían contener información sensible o restricciones de uso que impidan su publicación o acceso general. |
-| R002 | Técnico | Los distintos formatos de señales podrían requerir mecanismos diferentes para su procesamiento y visualización. |
-| R003 | Alcance | El proyecto podría incorporar funcionalidades adicionales de procesamiento o análisis que excedan el alcance inicial. |
-| R004 | Datos | La información asociada a las señales podría encontrarse incompleta, inconsistente o sin una estructura uniforme. |
-| R005 | Rendimiento | El tamaño o cantidad de archivos podría afectar el tiempo necesario para cargar y visualizar las señales. |
-| R006 | Adopción | Los usuarios podrían no adoptar la plataforma si la experiencia de uso no mejora significativamente respecto del mecanismo actual. |
-| R007 | Recursos | El equipo podría no disponer del tiempo o conocimientos necesarios para implementar determinados componentes del sistema. |
-| R008 | Infraestructura | El almacenamiento y/o infraestructura requerida podría superar los recursos gratuitos disponibles. |
+9. Coincidimos en que este es un proyecto viable. Autorizamos el inicio de la etapa de planificación del proyecto.
+Firma: Universidad Nacional de Villa Mercedes (UNViMe)
+Fecha: 1 de Agosto, 2026
+Colaborador del Proyecto: Estudiantes de Bioingeniería
 
-# 11. Cronograma de hitos
-| Hito | Plazo esperado |
-| :--- | :--- |
-| Aprobación del Acta de Constitución | Semana 1 |
-| Identificación y análisis de interesados | Semana 2 |
-| Relevamiento de necesidades y requisitos | Semana 3 |
-| Definición del alcance | Semana 3 |
-| Diseño/prototipo inicial | Semana 4 |
-| Definición de arquitectura | Semana 5 |
-| Primer incremento funcional | Semana 7 |
-| Pruebas y validación | Semana 9 |
-| Correcciones y mejoras | Semana 10 |
-| Validación con usuarios | Semana 11 |
-| Entrega final | Semana 12 |
-| Cierre del proyecto | Semana 13 |
+Firma: Universidad Nacional de Villa Mercedes (UNViMe)
+Fecha: 1 de Agosto, 2026
+Director del Proyecto: Astudillo-chan
 
-# 12. Recursos financieros preaprobados
-No se dispone de un presupuesto financiero específico preaprobado para el proyecto. Inicialmente se prevé utilizar herramientas y servicios gratuitos o disponibles para fines educativos. Cualquier necesidad de contratación de servicios pagos deberá ser evaluada y aprobada por el patrocinador correspondiente.
-
-# 13. Director del proyecto
-**Nombre:** Mateo Astudillo
-
-**Responsabilidades:**
-* Coordinar la planificación general del proyecto.
-* Organizar actividades, tiempos y entregables.
-* Coordinar el trabajo del equipo.
-* Facilitar la comunicación entre los integrantes y los interesados.
-* Realizar el seguimiento del avance.
-* Identificar y comunicar desvíos.
-* Coordinar la gestión de riesgos y cambios.
-* Mantener actualizada la documentación principal del proyecto.
-
-**Nivel de autoridad**
-El Director del Proyecto posee autoridad para organizar y asignar tareas dentro del equipo, coordinar las actividades y tomar decisiones operativas relacionadas con la ejecución del proyecto. Los cambios significativos que afecten el alcance, cronograma, presupuesto o los objetivos del proyecto deberán ser elevados al patrocinador para su aprobación.
-
-# 14. Patrocinador
-Patrocinador: A definir.
-
-# 15. Interesados clave
-
-**Interesados primarios**
-* Estudiantes y docentes de carreras afines a la salud
-
-**Interesados secundarios**
-* Autoridades de la universidad
-* Posibles patrocinadores.
-* Otras carreras que puedan utilizar las señales.
-
-# 16. Requisitos de aprobación
-
-El proyecto será considerado exitoso cuando la plataforma cumpla con los requisitos de alto nivel establecidos, las funcionalidades principales se encuentren implementadas y validadas, las pruebas definidas hayan sido satisfactorias y los representantes designados de los usuarios validen que la solución responde a las necesidades identificadas.
-
-**Criterios mínimos**
-* Consulta de señales funcional.
-* Visualización funcional.
-* Descarga funcional.
-* Gestión de señales para usuarios autorizados.
-* Control de acceso implementado.
-* Interfaz usable y responsive.
-* Pruebas realizadas.
-* Documentación entregada.
-* Validación por parte del patrocinador/representante del cliente.
-
-**Quién decide**
-El patrocinador o representante autorizado de Bioingeniería será responsable de determinar la aceptación del proyecto.
-
-# 17. Criterios de salida
-El proyecto podrá cerrarse cuando:
-* los entregables definidos hayan sido completados;
-* las funcionalidades principales hayan sido implementadas;
-* se hayan realizado las pruebas correspondientes;
-* no existan defectos críticos pendientes;
-* se haya validado el cumplimiento de los requisitos de alto nivel;
-* se haya entregado la documentación correspondiente;
-* el patrocinador haya aprobado formalmente el producto;
-* se hayan documentado las lecciones aprendidas;
-* se haya realizado la reunión de cierre.
