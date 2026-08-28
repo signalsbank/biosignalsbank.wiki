@@ -24,7 +24,7 @@
 
 * **Objetivo 1:** Implementar un módulo de visualización web que permita a los usuarios de ECS y EM acceder a señales biomédicas.
 * **Objetivo 2:** Permitir a los autorizados incorporar nuevas señales al banco.
-* **Objetivo 3:** Habilitar la descarga de señales biomedicas en formato edf.
+* **Objetivo 3:** Habilitar la descarga de señales biomedicas en formato EDF.
 
 ***[[Requisitos de alto nivel]]***
 
