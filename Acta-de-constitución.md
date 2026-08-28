@@ -52,7 +52,7 @@
     
 
 ## 3. _Costo Estimado_
-**Presupuesto Preliminar:** $ [Insertar monto real aprobado]
+**Presupuesto Preliminar:** $ [Insertar monto real aprobado] \
 **Link a Presupuesto Detallado:** [Insertar Link]
   
 
