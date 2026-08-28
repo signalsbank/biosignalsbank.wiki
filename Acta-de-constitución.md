@@ -22,8 +22,11 @@
 ## 2. _Descripción del proyecto_
 **Finalidad del proyecto (Justificación):** Facilitar el acceso, consulta y visualización de señales biomédicas utilizadas con fines académicos por estudiantes y docentes de carreras afines a la salud, mediante una plataforma web. Esto resolverá el problema actual de dependencia de software de escritorio específico y agilizará el proceso de estudio al eliminar la necesidad de descargas previas.
 
-* **Objetivo 1:** Implementar un módulo de visualización web que permita a los usuarios de ECS y EM acceder a señales biomédicas con una disponibilidad del sistema del 99% durante el ciclo lectivo (PREGUNTAR: Definir métrica exacta de disponibilidad o tiempo de carga).
-* **Objetivo 2:** Habilitar la descarga de al menos el 100% de la base de datos de señales en formato estándar EDF, asegurando la integridad del archivo original (PREGUNTAR: Definir volumen de datos esperado o tiempo máximo de descarga).
+* **Objetivo 1:** Implementar un módulo de visualización web que permita a los usuarios de ECS y EM acceder a señales biomédicas.
+* **Objetivo 2:** Permitir a los autorizados incorporar nuevas señales al banco.
+* **Objetivo 3:** Habilitar la descarga de señales biomedicas en formato edf.
+
+***[[Requisitos de alto nivel]]***
 
 **Descripción:** El equipo de Banco de Señales (BioSignal) y la UNViMe identificaron la necesidad de proveer a los estudiantes un entorno web centralizado, escalable y accesible desde cualquier dispositivo para interactuar con señales biomédicas con fines netamente educativos.
 
