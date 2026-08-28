@@ -6,7 +6,7 @@
 * **Patrocinador del Proyecto (Sponsor):** Universidad Nacional de Villa Mercedes (UNViMe) - [Nombre de la autoridad representante]    
 * **Clientes / Usuarios Finales:** Miembros de la Escuela de Ciencias de la Salud (ECS) y Escuela de Medicina (EM)
 * **Colaboradores:** Estudiantes de Bioingeniería
-* **Director del Proyecto:** Astudillo, Mateo  
+* **Director del Proyecto:** Astudillo, Mateo Tomás 
 
 ### Director del Proyecto y Equipo del proyecto
 * **Director del proyecto:** Astudillo, Mateo Tomás
@@ -68,7 +68,6 @@
 
 
 ## 5. _Supuestos, Restricciones, Dependencias, Impactos y Riesgos_
-**Resumen de Alto Nivel:**
 * **Supuestos:** Los usuarios cuentan con conexión a internet estable y dispositivos compatibles con navegadores web modernos.
 * **Restricciones:** El proyecto debe desarrollarse estrictamente dentro del límite de las 200 horas estimadas y finalizar el 27 de Noviembre de 2026.
 * **Dependencias:** Disponibilidad de los servidores de la UNViMe para el despliegue y provisión de la base de datos inicial de señales biomédicas.
