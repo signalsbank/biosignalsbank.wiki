@@ -16,8 +16,6 @@
 
 ## 2. Requisitos del Negocio (Business Requirements - BR)
 
-Definen el "por qué" del proyecto desde la perspectiva institucional de la UNViMe.
-
 * **BR-01 (Independencia Tecnológica):** La institución debe contar con una plataforma propia que elimine la brecha de software y reemplace/complemente sistemas rígidos de terceros (como LightWAVE de PhysioNet).
 * **BR-02 (Integración Académica):** El sistema debe servir como puente interdisciplinario entre la creación de herramientas de la carrera de Bioingeniería y la aplicación práctica de las Escuelas de Medicina y Ciencias de la Salud.
 * **BR-03 (Sostenibilidad Económica):** La solución debe ser autosustentable económicamente, requiriendo una inversión continua en infraestructura (costo recurrente directo) de $0 USD.
@@ -26,26 +24,19 @@ Definen el "por qué" del proyecto desde la perspectiva institucional de la UNVi
 
 ## 3. Requisitos de los Interesados (Stakeholder Requirements - SHR)
 
-Definen las necesidades que tienen los usuarios clave para poder alcanzar los requisitos del negocio.
-
 * **SHR-01 (Usuarios Creadores - Bioingeniería):**
 * **SHR-01.1:** Necesitan una interfaz administrativa web para subir archivos de señales de forma centralizada.
 * **SHR-01.2:** Requieren herramientas para gestionar metadatos asociados a las señales (frecuencia de muestreo, canales, unidades de medida).
 * **SHR-01.3:** Necesitan que el sistema valide automáticamente que los archivos cargados sean compatibles para evitar errores de renderizado posteriores.
-
 
 * **SHR-02 (Usuarios Consumidores - Ciencias de la Salud / Medicina):**
 * **SHR-02.1:** Deben poder acceder a las señales clínicas reales desde cualquier computadora a través de un navegador web estándar, sin barreras de instalación (zero-install).
 * **SHR-02.2:** Requieren interactuar gráficamente con la señal (desplazamiento y zoom).
 * **SHR-02.3:** Necesitan disponer de una herramienta para medir intervalos, aplicar filtros visuales básicos y colocar marcadores o anotaciones sobre las ondas con fines de ejercitación médica.
 
-
-
 ---
 
 ## 4. Requisitos de las Soluciones (Solution Requirements - SR)
-
-Basados en la norma ISO/IEC/IEEE 29148, describen las características, funciones y comportamientos que debe poseer el software.
 
 ### 4.1 Requisitos Funcionales (RF)
 
@@ -57,7 +48,6 @@ Basados en la norma ISO/IEC/IEEE 29148, describen las características, funcione
 * Ajuste de amplitud (escalado en el eje Y).
 * Selección y ocultamiento de canales individuales.
 
-
 * **RF-04 (Módulo "Scribe" de Anotaciones):** El sistema debe permitir a los usuarios crear, editar, guardar (persistir en base de datos) y visualizar marcadores de eventos fisiológicos sobre la curva graficada.
 * **RF-05 (Exportación):** El sistema debe incluir un botón de exportación que permita a los usuarios descargar los registros modificados o seleccionados en el formato estándar `.edf`.
 
@@ -65,14 +55,11 @@ Basados en la norma ISO/IEC/IEEE 29148, describen las características, funcione
 
 ## 5. Requisitos de Calidad (Quality / Non-Functional Requirements - QR)
 
-Atributos del sistema que garantizan su eficacia, eficiencia y seguridad tecnológica.
-
 * **QR-01 (Rendimiento de Renderizado):** El visor web debe ser capaz de renderizar al menos 10.000 muestras por segundo por canal.
 * **QR-02 (Fluidez Visual):** El desplazamiento continuo de las señales biomédicas en el visor debe mantenerse estable a un mínimo de 30 fotogramas por segundo (FPS) sin congelamiento de pantalla.
 * **QR-03 (Latencia y Tiempo de Respuesta):**
 * La carga inicial del visor de señales en el navegador debe ser inferior a 2 segundos.
 * El tiempo de procesamiento y subida por archivo en el backend debe ser inferior a 3 minutos.
-
 
 * **QR-04 (Usabilidad):** El diseño de la interfaz de usuario final debe requerir una curva de aprendizaje cercana a cero, orientada a usuarios sin conocimientos técnicos informáticos (Medicina).
 * **QR-05 (Compatibilidad):** El sistema debe ser 100% compatible y funcional sin extensiones en las últimas versiones estables de Google Chrome, Mozilla Firefox y Microsoft Edge.
@@ -81,8 +68,6 @@ Atributos del sistema que garantizan su eficacia, eficiencia y seguridad tecnol�
 ---
 
 ## 6. Requisitos de Transición y Preparación (Transition/Readiness Requirements - TR)
-
-Condiciones necesarias para pasar el software de la fase de desarrollo a la fase operativa académica.
 
 * **TR-01 (Despliegue Institucional):** El sistema debe empaquetarse y configurarse para su despliegue final usando infraestructura gratuita en la nube (ej. Vercel) y/o servidores provistos por la UNViMe.
 * **TR-02 (Población de Datos Base):** Antes de la puesta en marcha oficial, la plataforma debe ser poblada con un catálogo inicial de al menos **50 conjuntos de señales biomédicas** con sus respectivos metadatos categorizados.
@@ -93,8 +78,6 @@ Condiciones necesarias para pasar el software de la fase de desarrollo a la fase
 
 ## 7. Requisitos del Proyecto (Project Requirements - PR)
 
-Restricciones de gestión operativa, tiempo y recursos aplicables al equipo de desarrollo (Mateo Astudillo et al.).
-
 * **PR-01 (Restricción de Calendario):** Todos los módulos, pruebas y despliegues deben estar finalizados obligatoriamente a más tardar el **27 de Noviembre de 2026** para coincidir con el cierre lectivo.
 * **PR-02 (Restricción de Esfuerzo):** El desarrollo total acumulado del proyecto debe estar contenido dentro del rango preaprobado de **260 a 360 horas-hombre**.
 * **PR-03 (Presupuesto Cero):** El equipo tiene prohibido incurrir en gastos de licenciamiento de software o contratación de servidores de pago (Tolerancia $0 USD).
@@ -103,8 +86,6 @@ Restricciones de gestión operativa, tiempo y recursos aplicables al equipo de d
 ---
 
 ## 8. Criterios de Aceptación (Acceptance Criteria - AC)
-
-Métricas y condiciones innegociables para que el cliente (Sponsor/UNViMe) declare el producto y el proyecto como finalizado y exitoso.
 
 * **AC-01 (Validación de Backend e Ingesta):** El módulo administrador procesa correctamente el 100% de una muestra de prueba compuesta por archivos `.edf`, `.txt` y `.csv` de prueba, extrayendo metadatos sin fallas y reduciendo los errores de compatibilidad histórica de Bioingeniería en un 80%.
 * **AC-02 (Validación de Frontend y Visualizador):** Se comprueba empíricamente (mediante prueba de estrés) que el visor carga las señales en menos de 2 segundos, renderiza 10,000 muestras por segundo y permite hacer paneo a 30 FPS en Chrome, Firefox y Edge. Cumplido a más tardar el 23 de Octubre de 2026.
