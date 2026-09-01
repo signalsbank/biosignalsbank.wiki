@@ -327,4 +327,4 @@ Con la firma del presente documento, el Patrocinador y el Director del Proyecto 
 |---|---|---|
 | [Nombre del Representante de UNViMe] | Representante Institucional (Patrocinador) |  |
 | Astudillo, Mateo Tomás | Director del Proyecto (PM) |  |
-| Ávila Gelbes, Ignacio Nicolás | Asistente de PM / QA |  |
+| Ávila Gelbes, Ignacio Nicolás | Asistente de PM |  |
