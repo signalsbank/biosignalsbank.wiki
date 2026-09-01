@@ -1,8 +1,11 @@
 # Documento de Especificación de Requisitos (SRS)
 
 **Proyecto:** Banco de Señales Biomédicas ("BioSignal")
+
 **Versión:** 1.0
+
 **Fecha:** [Fecha Actual]
+
 **Elaborado por:** Equipo de Desarrollo de BioSignal (Director: Astudillo, Mateo Tomás)
 
 ---
