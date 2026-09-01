@@ -9,7 +9,7 @@
 - **Versión:** 1.0
 - **Fecha:** 1 de septiembre de 2026
 - **Director del Proyecto:** Mateo Tomás Astudillo
-- **Asistente de PM / QA:** Ignacio Nicolás Ávila Gelbes
+- **Asistente de PM:** Ignacio Nicolás Ávila Gelbes
 
 ---
 
@@ -103,7 +103,7 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 | INT-01 | Patrocinador Institucional — Universidad Nacional de Villa Mercedes (UNViMe), autoridades directivas. |
 | INT-02 | Colaboradores de carga de datos — Estudiantes y Docentes de la Carrera de Bioingeniería. |
 | INT-03 | Usuarios finales / clientes académicos — Estudiantes y Docentes de la Escuela de Ciencias de la Salud (ECS) y la Escuela de Medicina (EM). |
-| INT-04 | Equipo de Gestión y Desarrollo del Proyecto — Director de Proyecto, Asistente de PM/QA y Desarrolladores. |
+| INT-04 | Equipo de Gestión y Desarrollo del Proyecto — Director de Proyecto, Asistente de PM y Desarrolladores. |
 
 ### 2.3 Restricciones generales
 
