@@ -184,7 +184,6 @@ Traducen los requisitos de negocio y de interesados en capacidades concretas y v
 | RF-05 | El visor gráfico debe ofrecer zoom temporal sobre la señal. | INT-03 | Alta | D | El usuario aumenta o disminuye el nivel de detalle temporal manteniendo la fluidez de renderizado. |
 | RF-06 | El visor gráfico debe permitir el ajuste de amplitud de la señal visualizada. | INT-03 | Media | D | El usuario modifica la escala vertical de la onda sin distorsionar los datos originales. |
 | RF-07 | El visor gráfico debe permitir la selección de canales a visualizar cuando el registro contenga múltiples canales. | INT-03 | Baja | D | El usuario muestra u oculta canales individuales de un registro multicanal. |
-| RF-08 | El sistema debe implementar un módulo Scribe para crear, editar y guardar marcadores de eventos fisiológicos sobre la señal, con almacenamiento persistente. | INT-03 | Alta | T | Una anotación creada persiste tras cerrar sesión y volver a acceder al mismo registro. |
 | RF-09 | El sistema debe permitir la exportación/descarga de registros de señales en formato estandarizado EDF. | INT-02, INT-03 | Media | T | El archivo exportado en formato EDF es válido y reproducible en un lector EDF estándar. |
 | RF-10 | El backend debe exponer una API REST que sirva las muestras de señal procesadas en formato JSON optimizado para streaming web. | INT-04 | Alta | T | La API responde solicitudes de fragmentos (chunks) de señal cumpliendo los tiempos definidos en los requisitos de rendimiento (RNF-02). |
 
