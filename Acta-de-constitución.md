@@ -43,7 +43,7 @@
 * **Necesidad del Cliente / Creador de Datos (Estudiantes y Docentes de Bioingeniería):**
   * **Plataforma de carga centralizada:** Disponer de un repositorio web único para almacenar y organizar señales biomédicas fisiológicas.
   * **Gestión ágil de metadatos:** Interfaz de administración para cargar datos del registro (frecuencia de muestreo, canales, unidades).
-  * **Validación de compatibilidad:** Verificación automática de formatos (.edf, .txt, .csv) para asegurar que el visor gráfico pueda interpretarlos sin errores.
+  * **Validación de compatibilidad:** Verificación automática de formato ".edf" para asegurar que el visor gráfico pueda interpretarlos sin errores.
 * **Necesidad del Usuario Final / Consumidor (Estudiantes y Docentes de Medicina y Salud):**
   * **Entorno práctico sin barreras:** Acceso directo vía navegador web a señales clínicas reales para ejercitación académica.
   * **Visualización interactiva:** Capacidad de analizar registros gráficos sin requerir la instalación de software especializado ni complementos en sus computadoras.
@@ -62,7 +62,7 @@
 * **Restricciones Económicas y de Recursos:**
   * Despliegue bajo esquema de costo directo $0 en infraestructura comercial, priorizando el uso de servidores institucionales de la UNViMe o plataformas *cloud* en capas gratuitas (ej. Vercel).
 * **Restricciones Técnicas:**
-  * Soporte exclusivo para archivos biomédicos estándar acordados previamente (.edf, .txt, .csv).
+  * Soporte exclusivo para archivos biomédicos estándar acordados previamente ".edf".
   * Funcionamiento 100% en navegadores web modernos sin instalación de plugins, clientes de escritorio ni extensiones.
 * **Restricciones de Usabilidad y Legales:**
   * Curva de aprendizaje cercana a cero para usuarios finales (Medicina/Salud).
@@ -88,7 +88,7 @@ Desarrollar e implementar una plataforma web centralizada para la carga, gestió
 | Parte Interesada | Criterio de Éxito Específico |
 | :--- | :--- |
 | **1. Patrocinador (UNViMe / Autoridades)** | Despliegue del sistema funcional en producción antes del 27 de Noviembre de 2026 con $0 de costo recurrente extra en infraestructura y la entrega del 100% de la documentación técnica para su posterior mantenimiento. |
-| **2. Colaboradores (Estudiantes de Bioingeniería)** | Disponer de una plataforma donde el proceso de subida y validación de señales (.edf, .txt, .csv) reduzca en un 80% los errores de compatibilidad registrados anteriormente al intentar subir datos a herramientas externas. |
+| **2. Colaboradores (Estudiantes de Bioingeniería)** | Disponer de una plataforma donde el proceso de subida y validación de señales (.edf) reduzca en un 80% los errores de compatibilidad registrados anteriormente al intentar subir datos a herramientas externas. |
 | **3. Clientes / Usuarios Finales (Escuela de Ciencias de la Salud y Medicina)** | Que al menos el 90% de los estudiantes y docentes capacitados puedan buscar, visualizar y realizar anotaciones ("Scribe") en las señales en menos de 1 minuto desde cualquier navegador sin requerir soporte técnico ni software adicional. |
 | **4. Equipo de Desarrollo del Proyecto (PM y Devs)** | Concluir el alcance planificado dentro del rango de 260 a 360 horas hombre de trabajo, logrando que el 100% de los módulos superen la fase de pruebas de QA con cero fallas críticas antes de la fecha límite. |
 
@@ -98,7 +98,7 @@ Desarrollar e implementar una plataforma web centralizada para la carga, gestió
 
 * **Requisitos Funcionales (RF):**
   * **RF-01 (Autenticación y Roles):** Sistema de control de acceso diferenciando roles (Administrador/Bioingeniería vs. Estudiante/Docente de Salud).
-  * **RF-02 (Ingesta y Parseo):** Módulo de carga de archivos biomédicos en formatos .edf, .txt y .csv con extracción automática de frecuencia de muestreo y número de canales.
+  * **RF-02 (Ingesta y Parseo):** Módulo de carga de archivos biomédicos en formato ".edf" con extracción automática de frecuencia de muestreo y número de canales.
   * **RF-03 (Visualización Interactiva):** Visor gráfico con herramientas de desplazamiento (paneo), zoom temporal, ajuste de amplitud y selección de canales.
   * **RF-04 (Módulo Scribe):** Sistema de marcado de eventos fisiológicos sobre la señal con almacenamiento persistente en la base de datos.
   * **RF-05 (Exportación):** Función para descargar registros de señales en formato estandarizado EDF.
@@ -113,7 +113,7 @@ Desarrollar e implementar una plataforma web centralizada para la carga, gestió
 ## 8. _Descripción, Límites y Entregables Claves_
 
 ### **Descripción**
-El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la carga, gestión y visualización de bancos de señales biomédicas. El sistema permitirá a los Estudiantes de Bioingeniería (EB) cargar señales propias en formatos estándares (.edf, .txt, .csv) para que la Escuela de Ciencias de la Salud (ECS) y la Escuela de Medicina (EM) las utilicen interactivamente con fines didácticos, superando la limitación del sistema LightWAVE de PhysioNet que no permite la carga personalizada de registros.
+El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la carga, gestión y visualización de bancos de señales biomédicas. El sistema permitirá a los Estudiantes de Bioingeniería (EB) cargar señales propias en formato ".edf" para que la Escuela de Ciencias de la Salud (ECS) y la Escuela de Medicina (EM) las utilicen interactivamente con fines didácticos, superando la limitación del sistema LightWAVE de PhysioNet que no permite la carga personalizada de registros.
 
 ### **Límites (Alcance)**
 * **Incluye:**
@@ -129,7 +129,7 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 
 ### **Entregables Clave**
 1. **Módulo de Gestión y Autenticación:** Backend para el control de acceso de usuarios y administración de señales.
-2. **Motor de Parseo de Señales:** Componente capaz de procesar .edf, .txt y .csv y servirlos vía API REST en formato optimizado (JSON).
+2. **Motor de Parseo de Señales:** Componente capaz de procesar archivos ".edf" y servirlos vía API REST.
 3. **Visor Web de Señales:** Interfaz frontend interactiva (Canvas/WebGL) con controles de paneo, zoom y amplitud.
 4. **Módulo Scribe:** Sistema bidireccional para creación, edición y guardado de anotaciones clínicas sobre la onda.
 5. **Módulo de Exportación y Manuales:** Función de descarga EDF y entregables de documentación técnica y manuales de usuario.
@@ -227,5 +227,3 @@ Con la firma de este documento se autoriza formalmente el inicio del proyecto **
 | :--- | :--- | :--- |
 | **[Nombre del Representante de UNViMe]** | Representante Institucional de la UNViMe | 1 de Agosto de 2026 |
 | **Astudillo, Mateo Tomás** | Director del Proyecto (PM) | 1 de Agosto de 2026 |
-
-</div>
