@@ -1,4 +1,4 @@
-# _Acta de Constitución del Proyecto_
+# **Acta de Constitución del Proyecto**
 **Nombre del Proyecto:** Banco de Señales Biomédicas ("BioSignal")
 
 ---
