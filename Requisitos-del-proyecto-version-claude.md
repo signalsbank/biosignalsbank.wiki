@@ -6,7 +6,7 @@
 <li><strong>Versión:</strong> 1.0</li>
 <li><strong>Fecha:</strong> 1 de septiembre de 2026</li>
 <li><strong>Director del Proyecto:</strong> Mateo Tomás Astudillo</li>
-<li><strong>Asistente de PM / QA:</strong> Ignacio Nicolás Ávila Gelbes</li>
+<li><strong>Asistente de PM:</strong> Ignacio Nicolás Ávila Gelbes</li>
 </ul>
 <hr>
 <h2>Control de Versiones</h2>
