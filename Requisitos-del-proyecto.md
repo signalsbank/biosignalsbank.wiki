@@ -24,20 +24,6 @@
 | Estado | Borrador para aprobación del Patrocinador |
 | Documento base | Acta de Constitución del Proyecto BioSignal (01/08/2026) |
 
-## Tabla de Contenidos
-
-1. [[Introducción](https://github.com/signalsbank/biosignalsbank/wiki/_new#1-introducci%C3%B3n)](#1-introducción)
-2. [[Descripción General](https://github.com/signalsbank/biosignalsbank/wiki/_new#2-descripci%C3%B3n-general)](#2-descripción-general)
-3. [[Requisitos del Negocio (BR)](https://github.com/signalsbank/biosignalsbank/wiki/_new#3-requisitos-del-negocio-br)](#3-requisitos-del-negocio-br)
-4. [[Requisitos de los Interesados (StR)](https://github.com/signalsbank/biosignalsbank/wiki/_new#4-requisitos-de-los-interesados-str)](#4-requisitos-de-los-interesados-str)
-5. [[Requisitos de la Solución (SyR)](https://github.com/signalsbank/biosignalsbank/wiki/_new#5-requisitos-de-la-soluci%C3%B3n-syr)](#5-requisitos-de-la-solución-syr)
-6. [[Requisitos de Transición y Preparación Operativa (TR)](https://github.com/signalsbank/biosignalsbank/wiki/_new#6-requisitos-de-transici%C3%B3n-y-preparaci%C3%B3n-operativa-tr)](#6-requisitos-de-transición-y-preparación-operativa-tr)
-7. [[Requisitos del Proyecto (PR)](https://github.com/signalsbank/biosignalsbank/wiki/_new#7-requisitos-del-proyecto-pr)](#7-requisitos-del-proyecto-pr)
-8. [[Requisitos de Calidad (QR)](https://github.com/signalsbank/biosignalsbank/wiki/_new#8-requisitos-de-calidad-qr)](#8-requisitos-de-calidad-qr)
-9. [[Clasificación y Trazabilidad](https://github.com/signalsbank/biosignalsbank/wiki/_new#9-clasificaci%C3%B3n-y-trazabilidad)](#9-clasificación-y-trazabilidad)
-10. [[Criterios de Verificación y Validación](https://github.com/signalsbank/biosignalsbank/wiki/_new#10-criterios-de-verificaci%C3%B3n-y-validaci%C3%B3n)](#10-criterios-de-verificación-y-validación)
-11. [[Aprobación del Documento](https://github.com/signalsbank/biosignalsbank/wiki/_new#11-aprobaci%C3%B3n-del-documento)](#11-aprobación-del-documento)
-
 ---
 
 ## 1. Introducción
