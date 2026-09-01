@@ -80,7 +80,7 @@ Desarrollar e implementar una plataforma web centralizada para la carga, gestió
 ### Objetivos Medibles (Criterios SMART)
 * **Objetivo 1 (Visualizador Web):** Desarrollar e implementar un visor gráfico en el navegador capaz de renderizar al menos 10.000 muestras por segundo con una latencia de carga inicial menor a 2 segundos, desplegado y funcional al 100% antes del **23 de Octubre de 2026**.
 * **Objetivo 2 (Gestión y Carga):** Habilitar el módulo de administración y backend para que los colaboradores de Bioingeniería puedan cargar y categorizar exitosamente al menos **50 conjuntos de señales** biomédicas con sus metadatos antes del **10 de Noviembre de 2026**, logrando un tiempo medio de carga por archivo inferior a 3 minutos.
-* **Objetivo 3 (Adopción y Satisfacción Académica): Lograr la adopción de la plataforma BioSignal como herramienta de trabajo práctico en las cátedras de la Escuela de Ciencias de la Salud y la Escuela de Medicina durante el ciclo lectivo 2026.
+* **Objetivo 3 (Adopción y Satisfacción Académica): Lograr la adopción de la plataforma BioSignal como herramienta de trabajo práctico en las cátedras de la Escuela de Ciencias de la Salud y la Escuela de Medicina durante el ciclo lectivo 2026.**
 * **Objetivo 4 (Eficiencia y Plazo):** Completar el 100% de los entregables del proyecto dentro del límite presupuestario estimado ($0 en infraestructura de terceros) y cumpliendo con un esfuerzo total de desarrollo acumulado de entre **260 y 360 horas**, antes del **27 de Noviembre de 2026**.
 
 ### Criterios de Éxito por Parte Interesada (Stakeholder)
