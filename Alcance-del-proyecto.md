@@ -1,4 +1,4 @@
-# Enunciado del Alcance del Proyecto: Banco de Señales Biomédicas ("BioSignal")
+# **Enunciado del Alcance del Proyecto**
 
 **Descripción**
 El proyecto **"BioSignal"** consiste en el diseño, desarrollo e implementación de una plataforma web centralizada para la carga, gestión, visualización interactiva y análisis académico de señales biomédicas fisiológicas. Su propósito es dotar a la Universidad Nacional de Villa Mercedes (UNViMe) de un repositorio propio que elimine la dependencia de sistemas externos rígidos (como LightWAVE), sirviendo como herramienta puente entre el desarrollo técnico de la Carrera de Bioingeniería y la práctica docente de la Escuela de Ciencias de la Salud (ECS) y la Escuela de Medicina (EM).
