@@ -42,7 +42,7 @@
 
 * **Necesidad del Cliente / Creador de Datos (Estudiantes y Docentes de Bioingeniería):**
   * **Plataforma de carga centralizada:** Disponer de un repositorio web único para almacenar y organizar señales biomédicas fisiológicas.
-  * **Gestión ágil de metadatos:** Interfaz de administración para cargar datos del registro (frecuencia de muestreo, canales, unidades) sin complicaciones técnicas.
+  * **Gestión ágil de metadatos:** Interfaz de administración para cargar datos del registro (frecuencia de muestreo, canales, unidades).
   * **Validación de compatibilidad:** Verificación automática de formatos (.edf, .txt, .csv) para asegurar que el visor gráfico pueda interpretarlos sin errores.
 * **Necesidad del Usuario Final / Consumidor (Estudiantes y Docentes de Medicina y Salud):**
   * **Entorno práctico sin barreras:** Acceso directo vía navegador web a señales clínicas reales para ejercitación académica.
