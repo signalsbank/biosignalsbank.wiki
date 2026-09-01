@@ -1,4 +1,4 @@
-# **DOCUMENTO DE ESPECIFICACIÓN DE REQUISITOS**
+# **Documento de requisitos**
 
 ## **Proyecto BioSignal — Banco de Señales Biomédicas**
 
