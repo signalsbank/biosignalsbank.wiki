@@ -41,7 +41,7 @@ Documento base | Acta de Constitución del Proyecto BioSignal (01/08/2026)
 |---|---|
 | Versión | 1.0 |
 | Fecha | 01/09/2026 |
-| Autor | Ignacio Nicolás Ávila Gelbes (Asistente de PM / QA) |
+| Autor | Ignacio Nicolás Ávila Gelbes (Asistente de PM) |
 | Revisado por | Mateo Tomás Astudillo (Director del Proyecto) |
 | Estado | Borrador para aprobación del Patrocinador |
 | Documento base | Acta de Constitución del Proyecto BioSignal (01/08/2026) |
