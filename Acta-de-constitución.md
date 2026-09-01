@@ -1,4 +1,4 @@
-<div style="border: 2px solid #d1d5db; padding: 20px; border-radius: 6px; background-color: #ffffff; color: #000000;">
+---
 
 # _Acta de Constitución del Proyecto_
 **Nombre del Proyecto:** Banco de Señales Biomédicas ("BioSignal")
