@@ -108,8 +108,6 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 
 ## 3. Requisitos del Negocio (BR)
 
-Expresan el propósito estratégico institucional que da origen al proyecto, conforme a la Sección 5 ("Propósito del Proyecto") y Sección 3 ("Justificación General") del Acta de Constitución.
-
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 |---|---|---|---|---|---|
 | BR-01 | La plataforma debe permitir a la UNViMe gestionar su propio catálogo local de señales biomédicas, reemplazando o complementando el uso del sistema externo LightWAVE de PhysioNet. | INT-01 | Alta | D | La plataforma opera de forma autónoma en producción, sin dependencia de LightWAVE, validado por el Patrocinador antes del 27/11/2026. |
@@ -120,8 +118,6 @@ Expresan el propósito estratégico institucional que da origen al proyecto, con
 ---
 
 ## 4. Requisitos de los Interesados (StR)
-
-Expresan las necesidades declaradas por cada interesado (Sección 3 del Acta de Constitución), agrupadas por interesado de origen conforme a ISO/IEC/IEEE 29148.
 
 ### INT-01 — Patrocinador Institucional (UNViMe)
 
@@ -157,8 +153,6 @@ Expresan las necesidades declaradas por cada interesado (Sección 3 del Acta de 
 
 ## 5. Requisitos de la Solución (SyR)
 
-Traducen los requisitos de negocio y de interesados en capacidades concretas y verificables del sistema, siguiendo la subdivisión de IEEE 830 en requisitos funcionales y no funcionales.
-
 ### 5.1 Requisitos Funcionales (RF)
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
@@ -188,8 +182,6 @@ Traducen los requisitos de negocio y de interesados en capacidades concretas y v
 
 ## 6. Requisitos de Transición y Preparación Operativa (TR)
 
-Establecen las condiciones necesarias para migrar de la solución desarrollada a su operación real: carga inicial de datos, despliegue en producción, capacitación de usuarios y entrega documental.
-
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 |---|---|---|---|---|---|
 | TR-01 | Se debe generar un conjunto de señales sintéticas o de muestra desde el Hito 1, para no depender exclusivamente de la entrega de datos reales por parte de las facultades. | INT-04 | Alta | D | Al finalizar el Hito 1, el sistema cuenta con al menos un conjunto de señales de prueba cargado y navegable. |
@@ -201,8 +193,6 @@ Establecen las condiciones necesarias para migrar de la solución desarrollada a
 ---
 
 ## 7. Requisitos del Proyecto (PR)
-
-Restricciones de plazo, presupuesto, esfuerzo y cronograma que enmarcan la ejecución del proyecto, conforme a las Secciones 4, 10 y 11 del Acta de Constitución.
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 |---|---|---|---|---|---|
@@ -216,8 +206,6 @@ Restricciones de plazo, presupuesto, esfuerzo y cronograma que enmarcan la ejecu
 
 ## 8. Requisitos de Calidad (QR)
 
-Atributos de calidad transversales exigidos a la solución y al proceso de desarrollo, alineados con los criterios de éxito por interesado definidos en la Sección 6 del Acta de Constitución.
-
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 |---|---|---|---|---|---|
 | QR-01 | El 100% de los módulos entregados deben superar las pruebas de QA con cero fallas críticas antes de la fecha límite. | INT-01, INT-04 | Alta | I | Reporte de QA del Hito 5 sin fallas críticas abiertas. |
@@ -229,8 +217,6 @@ Atributos de calidad transversales exigidos a la solución y al proceso de desar
 ---
 
 ## 9. Clasificación y Trazabilidad
-
-Esta sección consolida la clasificación de todos los requisitos por interesado y por prioridad, requerida como criterio organizador transversal del presente documento, y resume su distribución por categoría normativa.
 
 ### 9.1 Clasificación por interesado
 
@@ -267,8 +253,6 @@ La prioridad de cada requisito se estableció en función de su criticidad para 
 ---
 
 ## 10. Criterios de Verificación y Validación
-
-Conforme a IEEE 830 e ISO/IEC/IEEE 29148, cada requisito debe ser verificable. La columna "Verif." de cada tabla indica el método aplicable:
 
 | Código | Método de verificación |
 |---|---|
