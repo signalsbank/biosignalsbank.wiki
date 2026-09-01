@@ -36,8 +36,8 @@ Definen las necesidades que tienen los usuarios clave para poder alcanzar los re
 
 * **SHR-02 (Usuarios Consumidores - Ciencias de la Salud / Medicina):**
 * **SHR-02.1:** Deben poder acceder a las señales clínicas reales desde cualquier computadora a través de un navegador web estándar, sin barreras de instalación (zero-install).
-* **SHR-02.2:** Requieren interactuar gráficamente con la señal (desplazamiento y zoom) de manera fluida y sencilla.
-* **SHR-02.3:** Necesitan disponer de una herramienta tipo "Scribe" para medir intervalos, aplicar filtros visuales básicos y colocar marcadores o anotaciones sobre las ondas con fines de ejercitación médica.
+* **SHR-02.2:** Requieren interactuar gráficamente con la señal (desplazamiento y zoom).
+* **SHR-02.3:** Necesitan disponer de una herramienta para medir intervalos, aplicar filtros visuales básicos y colocar marcadores o anotaciones sobre las ondas con fines de ejercitación médica.
 
 
 
