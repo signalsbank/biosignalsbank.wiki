@@ -48,7 +48,7 @@ El presente documento tiene como propósito especificar de manera completa, clas
 
 ### 1.2 Alcance
 
-Este documento cubre la totalidad de los requisitos identificados para el desarrollo, despliegue y puesta en operación de la plataforma web BioSignal, destinada a la carga, gestión, visualización interactiva y anotación académica de señales biomédicas (.edf, .txt, .csv). No cubre el diseño detallado de la solución (arquitectura de software, modelo de datos, diagramas UML), el cual se desarrolla en documentos técnicos posteriores derivados de esta especificación.
+Este documento cubre la totalidad de los requisitos identificados para el desarrollo, despliegue y puesta en operación de la plataforma web BioSignal, destinada a la carga, gestión, visualización interactiva y anotación académica de señales biomédicas ".edf". No cubre el diseño detallado de la solución (arquitectura de software, modelo de datos, diagramas UML), el cual se desarrolla en documentos técnicos posteriores derivados de esta especificación.
 
 ### 1.3 Definiciones, Acrónimos y Abreviaturas
 
@@ -109,7 +109,7 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 
 - Plazo obligatorio de finalización: 27 de noviembre de 2026.
 - Costo directo de infraestructura: $0 USD, priorizando servidores institucionales o capas gratuitas de despliegue cloud.
-- Soporte exclusivo de archivos .edf, .txt y .csv; funcionamiento 100% en navegador, sin plugins ni clientes de escritorio.
+- Soporte exclusivo de archivos ".edf"; funcionamiento 100% en navegador, sin plugins ni clientes de escritorio.
 - Anonimización absoluta e irreversible de todo dato personal o clínico de pacientes reales.
 
 ### 2.4 Supuestos y dependencias
@@ -150,7 +150,7 @@ Expresan las necesidades declaradas por cada interesado (Sección 3 del Acta de 
 |---|---|---|---|---|---|
 | StR-03 | Se debe disponer de un repositorio web único para almacenar y organizar señales biomédicas fisiológicas. | INT-02 | Alta | D | Repositorio operativo con catálogo navegable de señales antes del 10/11/2026. |
 | StR-04 | Se debe contar con una interfaz de administración ágil para cargar y editar metadatos del registro (frecuencia de muestreo, canales, unidades). | INT-02 | Alta | T | Un usuario Administrador completa la carga de metadatos de un archivo en un tiempo medio inferior a 3 minutos. |
-| StR-05 | El sistema debe validar automáticamente la compatibilidad de formato (.edf, .txt, .csv) al momento de la carga, informando errores de forma clara. | INT-02 | Alta | T | El 100% de los archivos con formato no soportado son rechazados con un mensaje de error explicativo antes de completar la carga. |
+| StR-05 | El sistema debe validar automáticamente la compatibilidad de formato ".edf" al momento de la carga, informando errores de forma clara. | INT-02 | Alta | T | El 100% de los archivos con formato no soportado son rechazados con un mensaje de error explicativo antes de completar la carga. |
 
 ### INT-03 — Usuarios Finales (Escuela de Ciencias de la Salud y Escuela de Medicina)
 
@@ -178,7 +178,7 @@ Traducen los requisitos de negocio y de interesados en capacidades concretas y v
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 |---|---|---|---|---|---|
 | RF-01 | El sistema debe implementar control de acceso diferenciado por roles: Administrador/Bioingeniería y Estudiante-Docente de Salud. | INT-02, INT-03 | Alta | T | Un usuario Administrador accede a funciones de carga y catálogo; un usuario Estudiante/Docente accede solo a visualización y anotación. |
-| RF-02 | El sistema debe permitir la carga de archivos biomédicos en formatos .edf, .txt y .csv. | INT-02 | Alta | T | El sistema acepta y procesa correctamente al menos un archivo válido de cada formato soportado. |
+| RF-02 | El sistema debe permitir la carga de archivos biomédicos en formatos ".edf". | INT-02 | Alta | T | El sistema acepta y procesa correctamente al menos un archivo válido de cada formato soportado. |
 | RF-03 | El sistema debe extraer automáticamente la frecuencia de muestreo y el número de canales del archivo cargado. | INT-02 | Alta | T | Los metadatos extraídos coinciden con los valores reales del archivo de prueba en el 100% de los casos evaluados. |
 | RF-04 | El visor gráfico debe ofrecer desplazamiento (paneo) sobre el eje temporal de la señal. | INT-03 | Alta | D | El usuario se desplaza a lo largo de todo el registro sin pérdida de datos visibles. |
 | RF-05 | El visor gráfico debe ofrecer zoom temporal sobre la señal. | INT-03 | Alta | D | El usuario aumenta o disminuye el nivel de detalle temporal manteniendo la fluidez de renderizado. |
