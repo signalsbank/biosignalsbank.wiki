@@ -5,10 +5,10 @@
 **Universidad Nacional de Villa Mercedes (UNViMe)** — Carrera de Bioingeniería  
 *Elaborado conforme a IEEE Std 830-1998 e ISO/IEC/IEEE 29148:2018*
 
-> * **Versión:** 1.0  
-> * **Fecha:** 1 de septiembre de 2026  
-> * **Director del Proyecto:** Mateo Tomás Astudillo  
-> * **Asistente de PM:** Ignacio Nicolás Ávila Gelbes
+* **Versión:** 1.0  
+* **Fecha:** 1 de septiembre de 2026  
+* **Director del Proyecto:** Mateo Tomás Astudillo  
+* **Asistente de PM:** Ignacio Nicolás Ávila Gelbes
 
 ## **Control de Versiones**
 
@@ -52,20 +52,20 @@ Este documento cubre la totalidad de los requisitos identificados para el desarr
 
 ### **1.4 Referencias normativas**
 
-> * IEEE Std 830-1998 — IEEE Recommended Practice for Software Requirements Specifications.  
-> * ISO/IEC/IEEE 29148:2018 — Systems and software engineering — Life cycle processes — Requirements engineering.  
-> * Acta de Constitución del Proyecto BioSignal, UNViMe, 1 de agosto de 2026 (documento base).
+* IEEE Std 830-1998 — IEEE Recommended Practice for Software Requirements Specifications.  
+* ISO/IEC/IEEE 29148:2018 — Systems and software engineering — Life cycle processes — Requirements engineering.  
+* Acta de Constitución del Proyecto BioSignal, UNViMe, 1 de agosto de 2026 (documento base).
 
 ### **1.5 Visión general del documento — metodología de clasificación**
 
 Siguiendo ISO/IEC/IEEE 29148:2018, los requisitos se clasifican en seis categorías jerárquicas, presentadas en las Secciones 3 a 8 de este documento:
 
-> * **Requisitos del Negocio (BR):** expresan el propósito estratégico y el valor institucional que persigue la UNViMe con el proyecto.  
-> * **Requisitos de los Interesados (StR):** expresan las necesidades de cada parte interesada, agrupadas por interesado.  
-> * **Requisitos de la Solución (SyR):** traducen las necesidades anteriores en capacidades concretas del sistema, divididos en Funcionales (RF) y No Funcionales (RNF).  
-> * **Requisitos de Transición y Preparación Operativa (TR):** condiciones necesarias para pasar de la solución desarrollada a su operación real (migración de datos, despliegue, capacitación).  
-> * **Requisitos del Proyecto (PR):** restricciones de plazo, costo, esfuerzo y cronograma que enmarcan la ejecución del proyecto.  
-> * **Requisitos de Calidad (QR):** atributos de calidad transversales exigidos a la solución y al proceso, alineados con los criterios de éxito del Acta de Constitución.
+* **Requisitos del Negocio (BR):** expresan el propósito estratégico y el valor institucional que persigue la UNViMe con el proyecto.  
+* **Requisitos de los Interesados (StR):** expresan las necesidades de cada parte interesada, agrupadas por interesado.  
+* **Requisitos de la Solución (SyR):** traducen las necesidades anteriores en capacidades concretas del sistema, divididos en Funcionales (RF) y No Funcionales (RNF).  
+* **Requisitos de Transición y Preparación Operativa (TR):** condiciones necesarias para pasar de la solución desarrollada a su operación real (migración de datos, despliegue, capacitación).  
+* **Requisitos del Proyecto (PR):** restricciones de plazo, costo, esfuerzo y cronograma que enmarcan la ejecución del proyecto.  
+* **Requisitos de Calidad (QR):** atributos de calidad transversales exigidos a la solución y al proceso, alineados con los criterios de éxito del Acta de Constitución.
 
 Cada requisito incluye, conforme a IEEE 830, un identificador único, una descripción verificable, el o los interesados de origen, una prioridad y un criterio de aceptación medible, detallados en la Sección 9 y en el glosario de verificación de la Sección 10\.
 
@@ -86,16 +86,16 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 
 ### **2.3 Restricciones generales**
 
-> * Plazo obligatorio de finalización: 27 de noviembre de 2026\.  
-> * Costo directo de infraestructura: $0 USD, priorizando servidores institucionales o capas gratuitas de despliegue cloud.  
-> * Soporte exclusivo de archivos ".edf"; funcionamiento 100% en navegador, sin plugins ni clientes de escritorio.  
-> * Anonimización absoluta e irreversible de todo dato personal o clínico de pacientes reales.
+* Plazo obligatorio de finalización: 27 de noviembre de 2026\.  
+* Costo directo de infraestructura: $0 USD, priorizando servidores institucionales o capas gratuitas de despliegue cloud.  
+* Soporte exclusivo de archivos ".edf"; funcionamiento 100% en navegador, sin plugins ni clientes de escritorio.  
+* Anonimización absoluta e irreversible de todo dato personal o clínico de pacientes reales.
 
 ### **2.4 Supuestos y dependencias**
 
-> * Los usuarios finales disponen de conexión a internet estable y navegadores web actualizados.  
-> * Las escuelas de la UNViMe proveerán oportunamente archivos de señal biomédica de prueba debidamente anonimizados.  
-> * La infraestructura de servidor/alojamiento provista por la UNViMe estará disponible y configurada a tiempo.
+* Los usuarios finales disponen de conexión a internet estable y navegadores web actualizados.  
+* Las escuelas de la UNViMe proveerán oportunamente archivos de señal biomédica de prueba debidamente anonimizados.  
+* La infraestructura de servidor/alojamiento provista por la UNViMe estará disponible y configurada a tiempo.
 
 ## **3\. Requisitos del Negocio (BR)**
 
