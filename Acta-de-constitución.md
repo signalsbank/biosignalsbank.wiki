@@ -24,8 +24,8 @@
 | Nombre | Rol y Responsabilidad |
 | :--- | :--- |
 | **Astudillo, Mateo** | Director del Proyecto (PM) |
-| **Ávila Gelbes, Ignacio Nicolás** | Asistente del Director del Proyecto / QA |
-| **Herrera, Germán Ezequiel** | Desarrollador Backend |
+| **Ávila Gelbes, Ignacio Nicolás** | Asistente del Director del Proyecto |
+| **Herrera, Germán Ezequiel** | Desarrollador Backend / QA |
 | **Mosainer, Martín David** | Desarrollador Full-Stack / Soporte Técnico |
 | **Chiecher, Eber Blas** | Desarrollador Backend / Infraestructura |
 | **Pereyra, Rocío** | Desarrolladora Frontend |
@@ -192,7 +192,7 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 1. **Patrocinador Institucional (Sponsor):** Universidad Nacional de Villa Mercedes (UNViMe) - Autoridades Directivas.
 2. **Colaboradores de Carga de Datos:** Estudiantes y Docentes de la Carrera de Bioingeniería.
 3. **Usuarios Finales / Clientes Académicos:** Estudiantes y Cuerpo Docente de la Escuela de Ciencias de la Salud (ECS) y Escuela de Medicina (EM).
-4. **Equipo de Gestión y Desarrollo:** Director del Proyecto (Mateo Astudillo), Asistente de PM/QA (Ignacio Ávila Gelbes) y Desarrolladores (Germán Herrera, Martín Mosainer, Eber Chiecher, Rocío Pereyra).
+4. **Equipo de Gestión y Desarrollo:** Director del Proyecto (Mateo Astudillo), Asistente de PM (Ignacio Ávila Gelbes) y Desarrolladores (Germán Herrera, Martín Mosainer, Eber Chiecher, Rocío Pereyra).
 
 ---
 
