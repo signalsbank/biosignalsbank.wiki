@@ -6,8 +6,8 @@
 ## 1. _Director del Proyecto y Equipo del Proyecto_
 
 ### Director y Asistente del Proyecto
-* **Director del Proyecto (PM):** Astudillo, Mateo Tomás
-* **Asistente del Director del Proyecto (QA):** Ávila Gelbes, Ignacio Nicolás
+* **Director del Proyecto:** Astudillo, Mateo Tomás
+* **Asistente del Director del Proyecto:** Ávila Gelbes, Ignacio Nicolás
 
 ### Responsabilidad y Nivel de Autoridad del Director del Proyecto
 * **Autoridad:**
