@@ -1,26 +1,4 @@
-<html><head></head><body><h1>DOCUMENTO DE ESPECIFICACIÓN DE REQUISITOS</h1>
-<h2>Proyecto BioSignal — Banco de Señales Biomédicas</h2>
-<p><strong>Universidad Nacional de Villa Mercedes (UNViMe)</strong> — Carrera de Bioingeniería</p>
-<p><em>Elaborado conforme a IEEE Std 830-1998 e ISO/IEC/IEEE 29148:2018</em></p>
-<ul>
-<li><strong>Versión:</strong> 1.0</li>
-<li><strong>Fecha:</strong> 1 de septiembre de 2026</li>
-<li><strong>Director del Proyecto:</strong> Mateo Tomás Astudillo</li>
-<li><strong>Asistente de PM:</strong> Ignacio Nicolás Ávila Gelbes</li>
-</ul>
-<hr>
-<h2>Control de Versiones</h2>
-
-Campo | Detalle
--- | --
-Versión | 1.0
-Fecha | 01/09/2026
-Autor | Ignacio Nicolás Ávila Gelbes (Asistente de PM)
-Revisado por | Mateo Tomás Astudillo (Director del Proyecto)
-Estado | Borrador para aprobación del Patrocinador
-Documento base | Acta de Constitución del Proyecto BioSignal (01/08/2026)
-
-</body></html># DOCUMENTO DE ESPECIFICACIÓN DE REQUISITOS
+# DOCUMENTO DE ESPECIFICACIÓN DE REQUISITOS
 
 ## Proyecto BioSignal — Banco de Señales Biomédicas
 
