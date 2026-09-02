@@ -14,7 +14,7 @@ El alcance del proyecto abarca el ciclo completo de desarrollo de software desde
 * Diseño e implementación de la arquitectura web utilizando herramientas gratuitas o institucionales ($0 costo recurrente directo).
 * Generación de datos sintéticos o de prueba durante la fase inicial.
 * Ejecución de pruebas de calidad (QA) exhaustivas en entornos controlados y navegadores web modernos.
-* Despliegue del sistema operativo en un servidor proporcionado por la UNViMe o plataformas cloud en su capa gratuita (ej. Vercel/Render).
+* Despliegue del sistema en un servidor proporcionado por la UNViMe o plataformas cloud en su capa gratuita (ej. Vercel/Render).
 * Elaboración y entrega de la documentación técnica y manuales de usuario antes del 27 de noviembre de 2026.
 
 **Del Producto**
