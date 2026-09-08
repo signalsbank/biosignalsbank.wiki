@@ -9,7 +9,7 @@ El proyecto **"BioSignal"** consiste en el diseño, desarrollo e implementación
 
 ## Alcance (Proyecto)
 El alcance del proyecto abarca el ciclo completo de desarrollo de software desde el diseño de la arquitectura hasta el despliegue en producción (Release 1.0).
-*Incluye:*
+<br> *Incluye:*
 * Gestión del proyecto técnico bajo un esfuerzo estimado de 260 a 360 horas de trabajo, dentro del período 1 de Agosto – 27 de Noviembre de 2026.
 * Diseño e implementación de la arquitectura web utilizando herramientas gratuitas o institucionales ($0 costo recurrente directo).
 * Generación de datos sintéticos o de prueba durante la fase inicial.
@@ -18,7 +18,7 @@ El alcance del proyecto abarca el ciclo completo de desarrollo de software desde
 * Elaboración y entrega de la documentación técnica y manuales de usuario antes del 27 de noviembre de 2026.
 * **Inclusión y capacitación de los usuarios finales**: planificación y ejecución de instancias de entrenamiento (presenciales o mediante material guiado) para que los usuarios de la ECS/EM y los colaboradores de Bioingeniería sepan operar el sistema antes de su liberación en las cátedras.
 * Cierre formal del proyecto, incluyendo la firma del Acta de Cierre.
-En síntesis: el alcance del proyecto comprende *todo el trabajo necesario* —y únicamente ese trabajo— para entregar exitosamente el producto BioSignal con las características especificadas, dentro del tiempo, costo y calidad definidos.
+<br> En síntesis: el alcance del proyecto comprende *todo el trabajo necesario* —y únicamente ese trabajo— para entregar exitosamente el producto BioSignal con las características especificadas, dentro del tiempo, costo y calidad definidos.
 
 *No incluye:*
 * Mantenimiento correctivo o evolutivo del sistema *una vez finalizado y entregado* el Release 1.0 (queda fuera del período del proyecto, aunque puede derivar en un proyecto/fase posterior).
@@ -57,7 +57,7 @@ En síntesis: el alcance del proyecto comprende *todo el trabajo necesario* —y
 
 ## Alcance (Producto)
 El alcance del producto comprende las funcionalidades y características del sistema final "BioSignal":
-*Incluye:*
+<br> *Incluye:*
 * *Gestión de acceso y roles:* Sistema de autenticación con perfiles diferenciados (Administrador/Bioingeniería y Usuario Final/Salud).
 * *Procesamiento de datos:* Motor capaz de analizar, extraer metadatos y convertir archivos estándar .edf para su transmisión vía API REST optimizada (JSON).
 * *Visualización en navegador:* Visor interactivo en HTML5 Canvas/WebGL que permite el paneo continuo, zoom temporal, ajuste de amplitud y selección de canales sin requerir plugins.
