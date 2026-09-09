@@ -22,3 +22,17 @@ graph TD
     Fase3 --> E31[1.3.1 Código Frontend]
     Fase3 --> E32[1.3.2 Código Backend]
 ```
+
+```mermaid
+mindmap
+  root((1.0 Proyecto Software))
+    1.1 Requisitos
+      1.1.1 Entrevistas con Clientes
+      1.1.2 Especificación SRS
+    1.2 Diseño y Arquitectura
+      1.2.1 Diseño de Interfaces
+      1.2.2 Modelo Entidad-Relación
+    1.3 Desarrollo
+      1.3.1 Componentes Frontend
+      1.3.2 Lógica Backend
+```
