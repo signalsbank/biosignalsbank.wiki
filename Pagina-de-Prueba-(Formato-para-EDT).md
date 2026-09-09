@@ -1,4 +1,19 @@
 ```mermaid
+treeView-beta
+            my-project/
+                src/
+                    components/
+                        Button.tsx
+                        Header.tsx
+                    App.tsx
+                    index.js
+                .gitignore
+                package.json
+                README.md
+```
+
+
+```mermaid
 graph TD
     %% Nivel 1: Proyecto Global
     Proyecto[1.0 Proyecto Software]
