@@ -5,9 +5,9 @@ El proyecto **"BioSignal"** consiste en el diseño, desarrollo e implementación
 
 ---
 
-# DE PROYECTO
+# PROYECTO:
 
-## Alcance (Proyecto)
+## Alcance
 El alcance del proyecto abarca el ciclo completo de desarrollo de software desde el diseño de la arquitectura hasta el despliegue en producción (Release 1.0).
 <br> *Incluye:*
 * Gestión del proyecto técnico bajo un esfuerzo estimado de 260 a 360 horas de trabajo, dentro del período 1 de Agosto – 27 de Noviembre de 2026.
@@ -25,28 +25,28 @@ El alcance del proyecto abarca el ciclo completo de desarrollo de software desde
 * Documentación Técnica de Arquitectura:** Detalles de los componentes, diagramas, API y dependencias para garantizar la mantenibilidad del sistema.
 * Manuales de Usuario:** Material de apoyo para usuarios administradores y usuarios finales (estudiantes/docentes).
 
-## Entregables (Proyecto) — Documentación y Cierre (PREGUNTAR)
+## Entregables — Documentación y Cierre (PREGUNTAR)
 - **Reportes de QA:** Evidencias de pruebas de estrés, rendimiento cruzado en navegadores y auditoría de privacidad.
 
 ### Criterios de Aceptación asociados
 - **Costo:** Evidencia comprobable de que el despliegue del Release 1.0 se realizó utilizando herramientas institucionales o capas gratuitas, incurriendo en $0 USD en infraestructura comercial.
 
-## Supuestos (Proyecto)
+## Supuestos
 - Las Escuelas de Ciencias de la Salud y Medicina proveerán archivos de señal biomédica de prueba (reales y debidamente anonimizados) de forma oportuna para la fase de pruebas (antes del Hito 2/3).
-- La UNViMe garantizará la disponibilidad y configuración a tiempo de la infraestructura de servidor o proveerá los permisos necesarios institucionales para los despliegues planificados.
+- La UNViMe garantizará la disponibilidad y configuración de la infraestructura de servidor o proveerá los permisos necesarios institucionales para los despliegues planificados.
 - La disponibilidad horaria del equipo de desarrollo, aunque condicionada a periodos de exámenes, permitirá mantener el rango estimado de 260 a 360 horas hombre de esfuerzo.
 
-## Exclusiones (Proyecto)
+## Exclusiones
 - Sustitución, homologación o certificación del software para reemplazar sistemas de uso hospitalario clínico oficial.
 
-## Restricciones (Proyecto)
-- **Tiempo:** Fecha límite inflexible (Hard Deadline) fijada para el 27 de noviembre de 2026 para sincronizarse con el cierre del calendario lectivo.
+## Restricciones
+- **Tiempo:** Fecha límite inflexible fijada para el 27 de noviembre de 2026 para sincronizarse con el cierre del calendario lectivo.
 - **Costo:** El presupuesto asignado para infraestructura de terceros es estrictamente $0 USD.
 - **Esfuerzo:** El rango de horas invertidas por el equipo de desarrollo no podrá exceder el tope de 360 horas.
 
 ---
 
-# DE PRODUCTO
+# PRODUCTO:
 
 ## Alcance (Producto)
 El alcance del producto comprende las funcionalidades y características del sistema final "BioSignal":
