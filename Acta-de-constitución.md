@@ -129,15 +129,15 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 ## 9. _Riesgos, Supuestos y Dependencias_
 
 * **Supuestos:**
-  * Los usuarios finales disponen de conexión a internet estable y dispositivos con navegadores web actualizados.
-  * Las escuelas de la UNViMe proveerán archivos de señal biomédica de prueba debidamente anonimizados de manera oportuna.
+  * Los usuarios finales disponen de conexión a internet estable y dispositivos con navegadores web modernos.
+  * El grupo de administradores de Bioingeniería proveerán archivos de señal biomédica de prueba debidamente anonimizados de manera oportuna.
 * **Restricciones:**
   * Desarrollo estrictamente acotado al rango de 260 a 360 horas de esfuerzo dentro del período del 1 de Agosto al 27 de Noviembre de 2026.
 * **Dependencias:**
-  * Disponibilidad y configuración a tiempo de la infraestructura de servidor/alojamiento provista por la UNViMe.
+  * Disponibilidad y configuración de la infraestructura de servidor/alojamiento provista por la UNViMe.
 * **Riesgos Principales:**
-  * **R1 (Retraso en entrega de datos):** Demora en la provisión de archivos EDF reales por parte de las facultades para la etapa de pruebas. *Mitigación:* Generar señales sintéticas o de muestra desde el Hito 1.
-  * **R2 (Rendimiento del renderizador):** Latencia o congelamiento del navegador al graficar registros muy extensos. *Mitigación:* Utilizar parseo por bloques (chunking) y renderizado acelerado con HTML5 Canvas/WebGL.
+  * **R1 (Retraso en entrega de datos):** Demora en la provisión de archivos EDF reales por parte del grupo de administradores de Bioingenieria para la etapa de pruebas. *Mitigación:* Obtener señales de otras fuentes desde el Hito 1.
+  * **R2 (Rendimiento del visualizador):** Latencia o congelamiento del navegador al graficar registros muy extensos. *Mitigación:* Utilizar parseo por bloques (chunking) y renderizado acelerado con HTML5 Canvas/WebGL.
   * **R3 (Disponibilidad del equipo):** Reducción de horas de desarrollo durante períodos de exámenes. *Mitigación:* Planificar un margen de flexibilidad en el cronograma entre los Hitos 2 y 3.
 
 ---
@@ -146,10 +146,10 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 
 | Hito | Período | Esfuerzo Est. | Entregable Clave |
 | :--- | :--- | :--- | :--- |
-| **Hito 1: Setup y Arquitectura Base** | 01/Ago - 14/Ago | ~35 hs | Entorno de desarrollo, repositorio inicial y prueba de concepto de lectura de señales vía consola mediante librería WFDB. |
+| **Hito 1: Arquitectura Base** | 01/Ago - 14/Ago | ~35 hs | Entorno de desarrollo, repositorio inicial y prueba de concepto de lectura de señales vía consola mediante librería WFDB (Wave Form Data Base). |
 | **Hito 2: Desarrollo del Motor Backend** | 15/Ago - 11/Sep | ~80 hs | API REST completa para conversión y streaming de muestras biomédicas en formato JSON con metadatos. |
-| **Hito 3: Visor Frontend de Señales** | 12/Sep - 23/Oct | ~120 hs | Interfaz web interactiva funcional con renderizado fluido (Canvas/WebGL), controles de zoom, paneo y escala. |
-| **Hito 4: Módulo Scribe (Anotaciones)** | 24/Oct - 10/Nov | ~35 hs | Módulo de lectura/escritura de marcadores de eventos fisiológicos persistentes en base de datos. |
+| **Hito 3: Visor Frontend de Señales** | 12/Sep - 23/Oct | ~120 hs | Interfaz web interactiva funcional con renderizado (Canvas/WebGL), controles de zoom, paneo y amplitud. |
+| **Hito 4: Módulo Anotaciones** | 24/Oct - 10/Nov | ~35 hs | Módulo de lectura/escritura de marcadores de eventos fisiológicos persistentes en base de datos. |
 | **Hito 5: QA, Optimización y Entrega Final** | 11/Nov - 27/Nov | ~40 hs | Pruebas de estrés, corrección de bugs, despliegue en servidor de producción (Release 1.0) y entrega de documentación. |
 
 ---
@@ -157,24 +157,10 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 ## 11. _Estimación de Costos y Recursos_
 
 ### **Presupuesto Financiero y Sostenibilidad**
-* **Costo Directo del Proyecto:** $0 USD (Desarrollado bajo esquema académico-estudiantil).
-* **Valorización Referencial del Mercado (LATAM):** 
-  * Tarifa Promedio: $15 a $30 USD / hora.
-  * Para una carga de 260 a 360 horas, el valor estimado de mercado del desarrollo asciende a **$3,900 - $10,800 USD**.
+* **Costo Directo del Proyecto:** $0 USD.
 * **Infraestructura:** Esquema $0 costo recurrente mediante utilización de servidores UNViMe / cuentas gratuitas de despliegue cloud (Vercel/Render).
+* **Derechos de publicidad:** El equipo de desarrollo se queda con las ganancias generadas por la publicidad del sistema.
 
-### **Recursos Temporales por Fase**
-* **Fecha de Inicio:** 1 de Agosto de 2026
-* **Fecha de Finalización:** 27 de Noviembre de 2026
-
-| Fase del Proyecto | Alcance Técnico | Perfil Requerido | Horas Estimadas |
-| :--- | :--- | :--- | :--- |
-| **1. Arquitectura y Setup** | Servidor, repositorios, integración WFDB y estructura API REST. | Arquitecto / Backend | 30 - 40 hs |
-| **2. Desarrollo Backend** | Motor de parseo de señales, streaming JSON, gestión de metadatos. | Dev Backend | 70 - 90 hs |
-| **3. Desarrollo Frontend** | Interfaz de usuario, motor de dibujado Canvas/WebGL, controles interactivos. | Dev Frontend | 100 - 140 hs |
-| **4. Módulo Scribe** | Sistema de marcado de picos y persistencia de eventos. | Dev Full-Stack | 30 - 40 hs |
-| **5. QA y Despliegue** | Pruebas de rendimiento, optimización de memoria y despliegue final. | QA / DevOps | 30 - 50 hs |
-| **Total Estimado** | | | **260 - 360 hs** |
 
 ---
 
