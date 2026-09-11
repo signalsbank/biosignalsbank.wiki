@@ -21,11 +21,11 @@ El alcance del proyecto abarca el ciclo completo de desarrollo de software desde
 * Adquisición de hardware, licencias comerciales o servicios pagos de terceros (coherente con la restricción de $0 USD).
 * Migración automática o importación masiva de datos históricos desde LightWAVE u otros sistemas externos.
 * Actividades de difusión institucional o marketing de la plataforma fuera del ámbito académico de la UNViMe
+* Código Fuente:** Repositorio completo del sistema (Frontend y Backend).
+* Documentación Técnica de Arquitectura:** Detalles de los componentes, diagramas, API y dependencias para garantizar la mantenibilidad del sistema.
+* Manuales de Usuario:** Material de apoyo para usuarios administradores y usuarios finales (estudiantes/docentes).
 
-## Entregables (Proyecto) — Documentación y Cierre
-- **Código Fuente:** Repositorio completo del sistema (Frontend y Backend).
-- **Documentación Técnica de Arquitectura:** Detalles de los componentes, diagramas, API y dependencias para garantizar la mantenibilidad del sistema.
-- **Manuales de Usuario:** Material de apoyo para usuarios administradores y usuarios finales (estudiantes/docentes).
+## Entregables (Proyecto) — Documentación y Cierre (PREGUNTAR)
 - **Reportes de QA:** Evidencias de pruebas de estrés, rendimiento cruzado en navegadores y auditoría de privacidad.
 
 ### Criterios de Aceptación asociados
