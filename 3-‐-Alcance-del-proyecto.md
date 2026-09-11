@@ -48,18 +48,16 @@ El alcance del proyecto abarca el ciclo completo de desarrollo de software desde
 
 # PRODUCTO:
 
-## Alcance (Producto)
+## Alcance
 El alcance del producto comprende las funcionalidades y características del sistema final "BioSignal":
 <br> *Incluye:*
-* *Gestión de acceso y roles:* Sistema de autenticación con perfiles diferenciados (Administrador/Bioingeniería y Usuario Final/Salud).
-* *Procesamiento de datos:* Motor capaz de analizar, extraer metadatos y convertir archivos estándar .edf para su transmisión vía API REST optimizada (JSON).
-* *Visualización en navegador:* Visor interactivo en HTML5 Canvas/WebGL que permite el paneo continuo, zoom temporal, ajuste de amplitud y selección de canales sin requerir plugins.
-* *Anotación y análisis (Scribe):* Herramienta para la creación, edición y persistencia de marcadores de eventos fisiológicos sobre los registros gráficos.
+* *Gestión de acceso y roles:* Sistema de autenticación con perfiles diferenciados (Consultor y Administrador).
+* *Procesamiento de datos:* Motor capaz de analizar, extraer datos y convertir archivos estándar .edf para su transmisión.
+* *Visualización en navegador:* Visor interactivo que permite el paneo continuo, zoom temporal, ajuste de amplitud y selección de canales.
 * *Exportación:* Capacidad de descargar señales procesadas en formato estándar EDF.
-* *Catálogo Base:* Al menos 50 conjuntos de señales biomédicas de prueba, cargados y categorizados.
-* Buscar datos de prueba de otras fuentes.
-* Ejecución de pruebas de calidad (QA) exhaustivas en entornos controlados y navegadores web modernos.
-* Despliegue del sistema en un servidor proporcionado por la UNViMe o plataformas cloud en su capa gratuita (ej. Vercel/Render).
+* *Catálogo Base:* Al menos 50 conjuntos de señales biomédicas de prueba, cargados y categorizados (buscar datos de prueba de otras fuentes).
+* *Pruebas de calidad:* Ejecución de pruebas de calidad (QA) exhaustivas en entornos controlados y navegadores web modernos.
+* *Despliegue:* Despliegue del sistema en un servidor proporcionado por la UNViMe o plataformas cloud en su capa gratuita (ej. Vercel/Render).
 
 *No incluye:*
 * Conexión física, integración de hardware o captura de señales biomédicas en tiempo real desde equipos médicos hospitalarios.
