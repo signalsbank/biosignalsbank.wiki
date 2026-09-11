@@ -12,11 +12,6 @@ El alcance del proyecto abarca el ciclo completo de desarrollo de software desde
 <br> *Incluye:*
 * Gestión del proyecto técnico bajo un esfuerzo estimado de 260 a 360 horas de trabajo, dentro del período 1 de Agosto – 27 de Noviembre de 2026.
 * Diseño e implementación de la arquitectura web utilizando herramientas gratuitas o institucionales ($0 costo recurrente directo).
-* Generación de datos sintéticos o de prueba durante la fase inicial.
-* Ejecución de pruebas de calidad (QA) exhaustivas en entornos controlados y navegadores web modernos.
-* Despliegue del sistema en un servidor proporcionado por la UNViMe o plataformas cloud en su capa gratuita (ej. Vercel/Render).
-* Elaboración y entrega de la documentación técnica y manuales de usuario antes del 27 de noviembre de 2026.
-* **Inclusión y capacitación de los usuarios finales**: planificación y ejecución de instancias de entrenamiento (presenciales o mediante material guiado) para que los usuarios de la ECS/EM y los colaboradores de Bioingeniería sepan operar el sistema antes de su liberación en las cátedras.
 * Cierre formal del proyecto, incluyendo la firma del Acta de Cierre.
 <br> En síntesis: el alcance del proyecto comprende *todo el trabajo necesario* —y únicamente ese trabajo— para entregar exitosamente el producto BioSignal con las características especificadas, dentro del tiempo, costo y calidad definidos.
 
@@ -64,6 +59,9 @@ El alcance del producto comprende las funcionalidades y características del sis
 * *Anotación y análisis (Scribe):* Herramienta para la creación, edición y persistencia de marcadores de eventos fisiológicos sobre los registros gráficos.
 * *Exportación:* Capacidad de descargar señales procesadas en formato estándar EDF.
 * *Catálogo Base:* Al menos 50 conjuntos de señales biomédicas de prueba, cargados y categorizados.
+* Buscar datos de prueba de otras fuentes.
+* Ejecución de pruebas de calidad (QA) exhaustivas en entornos controlados y navegadores web modernos.
+* Despliegue del sistema en un servidor proporcionado por la UNViMe o plataformas cloud en su capa gratuita (ej. Vercel/Render).
 
 *No incluye:*
 * Conexión física, integración de hardware o captura de señales biomédicas en tiempo real desde equipos médicos hospitalarios.
