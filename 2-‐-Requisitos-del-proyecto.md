@@ -103,7 +103,7 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | BR-01 | La plataforma debe permitir a la UNViMe gestionar su propio catálogo local de señales biomédicas, reemplazando o complementando el uso del sistema externo LightWAVE de PhysioNet. | INT-01 | Alta | D | La plataforma opera de forma autónoma en producción, sin dependencia de LightWAVE, validado por el Patrocinador antes del 27/11/2026. |
 | BR-02 | El proyecto debe generar una herramienta puente entre la formación técnica de Bioingeniería y la práctica docente de Ciencias de la Salud y Medicina. | INT-01, INT-02, INT-03 | Alta | D | La plataforma es adoptada como herramienta de trabajo práctico en al menos una cátedra de ECS y una de EM durante el ciclo lectivo 2026\. |
-| BR-03 | La solución debe desarrollarse y desplegarse bajo un esquema de costo directo $0, sin comprometer presupuesto institucional en infraestructura comercial. | INT-01 | Alta | I | No se registran gastos de infraestructura de terceros al momento del cierre del proyecto. |
+| BR-03 | La solución debe desarrollarse y desplegarse bajo un esquema de costo directo $0 USD, sin comprometer presupuesto institucional en infraestructura comercial. | INT-01 | Alta | I | No se registran gastos de infraestructura de terceros al momento del cierre del proyecto. |
 | BR-04 | El proyecto debe concluir dentro del período comprendido entre el 1 de agosto y el 27 de noviembre de 2026, en sincronía con el cierre del calendario académico lectivo. | INT-01, INT-04 | Alta | I | Acta de cierre del proyecto firmada en fecha igual o anterior al 27/11/2026. |
 
 ## **4\. Requisitos de los Interesados (StR)**
@@ -113,14 +113,14 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | StR-01 | El sistema debe operar sobre infraestructura gratuita o institucional, sin costos recurrentes de terceros. | INT-01 | Alta | I | Comprobante de costo $0 de infraestructura verificado al cierre del proyecto. |
-| StR-02 | Se debe entregar documentación técnica completa (arquitectura, manuales) que permita a la UNViMe dar mantenimiento futuro a la plataforma. | INT-01 | Alta | I | Documentación técnica y manuales de usuario entregados y aprobados por el Patrocinador en el Hito 5\. |
+| StR-02 |. | INT-01 | Alta | I | Documentación técnica y manuales de usuario entregados y aprobados por el Patrocinador en el Hito 5\. |
 
 ### **INT-02 — Colaboradores de Bioingeniería (creadores de datos)**
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | StR-03 | Se debe disponer de un repositorio web único para almacenar y organizar señales biomédicas fisiológicas. | INT-02 | Alta | D | Repositorio operativo con catálogo navegable de señales antes del 10/11/2026. |
-| StR-04 | Se debe contar con una interfaz de administración ágil para cargar y editar metadatos del registro (frecuencia de muestreo, canales, unidades). | INT-02 | Alta | T | Un usuario Administrador completa la carga de metadatos de un archivo en un tiempo medio inferior a 3 minutos. |
+| StR-04 | Se debe contar con una interfaz de administración para cargar y editar metadatos del registro (frecuencia de muestreo, canales, unidades). | INT-02 | Alta | T | Un usuario Administrador completa la carga de metadatos de un archivo en un tiempo medio inferior a 3 minutos. |
 | StR-05 | El sistema debe validar automáticamente la compatibilidad de formato ".edf" al momento de la carga, informando errores de forma clara. | INT-02 | Alta | T | El 100% de los archivos con formato no soportado son rechazados con un mensaje de error explicativo antes de completar la carga. |
 
 ### **INT-03 — Usuarios Finales (Escuela de Ciencias de la Salud y Escuela de Medicina)**
@@ -129,14 +129,14 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | StR-06 | Se debe poder acceder a las señales clínicas directamente desde un navegador web, sin instalar software ni complementos. | INT-03 | Alta | D | El acceso y la visualización de una señal se logran desde Chrome, Firefox o Edge sin instalación adicional. |
 | StR-07 | Se debe poder visualizar de forma interactiva los registros gráficos de las señales (zoom, paneo, escala). | INT-03 | Alta | D | El usuario aplica zoom y desplazamiento sobre una señal cargada sin recarga de página. |
-| StR-08 | Se deben disponer de herramientas sencillas para aplicar filtros básicos, medir intervalos y agregar marcadores sobre las ondas (módulo Scribe). | INT-03 | Media | T | Un usuario sin capacitación previa logra agregar una anotación en menos de 1 minuto. |
+| StR-08 | . | INT-03 | Media | T | Un usuario sin capacitación previa logra agregar una anotación en menos de 1 minuto. |
 
 ### **INT-04 — Equipo de Gestión y Desarrollo del Proyecto**
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| StR-09 | El equipo debe poder ejecutar el proyecto dentro de un esfuerzo acumulado de entre 260 y 360 horas hombre. | INT-04 | Alta | I | Registro de horas acumuladas al cierre del proyecto dentro del rango establecido. |
-| StR-10 | El Director del Proyecto debe contar con autoridad para redistribuir tareas y tomar decisiones técnicas de arquitectura sin aprobación adicional, siempre que no se incrementen costos ni se afecte la fecha de entrega. | INT-04 | Baja | I | Decisiones técnicas documentadas y aplicadas sin necesidad de escalamiento formal, registradas en la bitácora del proyecto. |
+| StR-09 | (CAMBIAR) El equipo debe poder ejecutar el proyecto dentro de un esfuerzo acumulado de entre 260 y 360 horas hombre. | INT-04 | Alta | I | Registro de horas acumuladas al cierre del proyecto dentro del rango establecido. |
+| StR-10 | . | INT-04 | Baja | I | Decisiones técnicas documentadas y aplicadas sin necesidad de escalamiento formal, registradas en la bitácora del proyecto. |
 
 ## **5\. Requisitos de la Solución (SyR)**
 
@@ -144,7 +144,7 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| RF-01 | El sistema debe implementar control de acceso diferenciado por roles: Administrador/Bioingeniería y Estudiante-Docente de Salud. | INT-02, INT-03 | Alta | T | Un usuario Administrador accede a funciones de carga y catálogo; un usuario Estudiante/Docente accede solo a visualización y anotación. |
+| RF-01 | El sistema debe implementar control de acceso diferenciado por roles: Consultor y Administrador. | INT-02, INT-03 | Alta | T | Un usuario Administrador accede a funciones de carga y catálogo; un usuario Estudiante/Docente accede solo a visualización y anotación. |
 | RF-02 | El sistema debe permitir la carga de archivos biomédicos en formatos ".edf". | INT-02 | Alta | T | El sistema acepta y procesa correctamente al menos un archivo válido de cada formato soportado. |
 | RF-03 | El sistema debe extraer automáticamente la frecuencia de muestreo y el número de canales del archivo cargado. | INT-02 | Alta | T | Los metadatos extraídos coinciden con los valores reales del archivo de prueba en el 100% de los casos evaluados. |
 | RF-04 | El visor gráfico debe ofrecer desplazamiento (paneo) sobre el eje temporal de la señal. | INT-03 | Alta | D | El usuario se desplaza a lo largo de todo el registro sin pérdida de datos visibles. |
@@ -152,16 +152,16 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 | RF-06 | El visor gráfico debe permitir el ajuste de amplitud de la señal visualizada. | INT-03 | Media | D | El usuario modifica la escala vertical de la onda sin distorsionar los datos originales. |
 | RF-07 | El visor gráfico debe permitir la selección de canales a visualizar cuando el registro contenga múltiples canales. | INT-03 | Baja | D | El usuario muestra u oculta canales individuales de un registro multicanal. |
 | RF-08 | El sistema debe permitir la exportación/descarga de registros de señales en formato estandarizado EDF. | INT-02, INT-03 | Media | T | El archivo exportado en formato EDF es válido y reproducible en un lector EDF estándar. |
-| RF-09 | El backend debe exponer una API REST que sirva las muestras de señal procesadas en formato JSON optimizado para streaming web. | INT-04 | Alta | T | La API responde solicitudes de fragmentos (chunks) de señal cumpliendo los tiempos definidos en los requisitos de rendimiento (RNF-02). |
+| RF-09 | . | INT-04 | Alta | T | La API responde solicitudes de fragmentos (chunks) de señal cumpliendo los tiempos definidos en los requisitos de rendimiento (RNF-02). |
 
 ### **5.2 Requisitos No Funcionales (RNF)**
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| RNF-01 | Usabilidad: la interfaz debe ser limpia e intuitiva, con una curva de aprendizaje cercana a cero para usuarios sin conocimientos de programación. | INT-03 | Alta | T | Al menos el 90% de los usuarios capacitados logran buscar, visualizar y anotar una señal en menos de 1 minuto sin soporte técnico. |
-| RNF-02 | Rendimiento (renderizado): el visor debe renderizar al menos 10.000 muestras por segundo, con una latencia de carga inicial menor a 2 segundos. | INT-03 | Alta | T | Pruebas de carga confirman ambos umbrales sobre un registro de referencia estándar. |
-| RNF-03 | Rendimiento (fluidez): el renderizado debe mantener un mínimo de 30 FPS durante el desplazamiento continuo de la señal, sin congelamiento de pantalla. | INT-03 | Alta | T | Medición de FPS durante pruebas de desplazamiento continuo ≥ 30 FPS sostenidos. |
-| RNF-04 | Compatibilidad: el sistema debe ser 100% funcional en las últimas versiones de Google Chrome, Mozilla Firefox y Microsoft Edge, sin plugins ni extensiones. | INT-03 | Alta | T | Pruebas funcionales completas ejecutadas exitosamente en los tres navegadores soportados. |
+| RNF-01 | . | INT-03 | Alta | T | Al menos el 90% de los usuarios capacitados logran buscar, visualizar y anotar una señal en menos de 1 minuto sin soporte técnico. |
+| RNF-02 | Rendimiento (renderizado): el visor debe renderizar al menos 100 muestras en simultaneo con una latencia de carga inicial menor a 10 segundos. | INT-03 | Alta | T | Pruebas de carga confirman ambos umbrales sobre un registro de referencia estándar. |
+| RNF-03 | . | INT-03 | Alta | T | Medición de FPS durante pruebas de desplazamiento continuo ≥ 30 FPS sostenidos. |
+| RNF-04 | Compatibilidad: el sistema debe ser funcional en las últimas versiones de los navegadores modernos. | INT-03 | Alta | T | Pruebas funcionales completas ejecutadas exitosamente en los tres navegadores soportados. |
 | RNF-05 | Privacidad: el sistema debe garantizar la anonimización absoluta e irreversible de cualquier dato personal o clínico antes del almacenamiento definitivo. | INT-01, INT-02 | Alta | A | Auditoría de datos almacenados no revela identificadores personales en el 100% de los registros evaluados. |
 | RNF-06 | Disponibilidad: el sistema debe estar disponible durante el horario académico habitual sin interrupciones no planificadas. | INT-01, INT-03 | Media | A | Tiempo de actividad (uptime) registrado durante el período de uso académico sin incidentes críticos. |
 
@@ -169,18 +169,18 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| TR-01 | Se debe generar un conjunto de señales sintéticas o de muestra desde el Hito 1, para no depender exclusivamente de la entrega de datos reales por parte de las facultades. | INT-04 | Alta | D | Al finalizar el Hito 1, el sistema cuenta con al menos un conjunto de señales de prueba cargado y navegable. |
+| TR-01 | Se debe buscar un conjunto de señales de prueba desde el Hito 1, para no depender exclusivamente de la entrega de datos reales por parte de las facultades. | INT-04 | Alta | D | Al finalizar el Hito 1, el sistema cuenta con al menos un conjunto de señales de prueba cargado y navegable. |
 | TR-02 | Se deben cargar y categorizar al menos 50 conjuntos de señales biomédicas (reales o de referencia) con sus metadatos antes del 10 de noviembre de 2026\. | INT-02 | Alta | I | El catálogo del sistema contiene 50 o más conjuntos de señales publicados y accesibles. |
 | TR-03 | Se debe desplegar la plataforma en el servidor de producción definitivo (institucional o cloud gratuito) antes del cierre del proyecto. | INT-01, INT-04 | Alta | D | La URL de producción responde correctamente y aloja la versión Release 1.0. |
-| TR-04 | Se debe capacitar y/o proveer material de apoyo a los usuarios finales (ECS/EM) para el uso de la plataforma, previo a su adopción curricular. | INT-03 | Media | I | Manual de usuario entregado y, de corresponder, sesión de capacitación realizada antes del inicio de uso en cátedra. |
-| TR-05 | Se debe entregar la documentación técnica de arquitectura y los manuales de usuario como parte del cierre formal del proyecto. | INT-01 | Alta | I | Documentación entregada y aprobada por el Patrocinador junto con el Acta de Cierre. |
+| TR-04 | . | INT-03 | Media | I | Manual de usuario entregado y, de corresponder, sesión de capacitación realizada antes del inicio de uso en cátedra. |
+| TR-05 | . | INT-01 | Alta | I | Documentación entregada y aprobada por el Patrocinador junto con el Acta de Cierre. |
 
 ## **7\. Requisitos del Proyecto (PR)**
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | PR-01 | El proyecto debe completarse dentro del período comprendido entre el 1 de agosto y el 27 de noviembre de 2026\. | INT-01, INT-04 | Alta | I | Fecha de cierre formal igual o anterior al 27/11/2026. |
-| PR-02 | El esfuerzo total de desarrollo acumulado debe mantenerse entre 260 y 360 horas hombre. | INT-04 | Alta | I | Registro de horas del equipo al cierre del proyecto dentro del rango definido. |
+| PR-02 | El esfuerzo total de desarrollo acumulado debe mantenerse entre 260 y 360 horas de trabajo. | INT-04 | Alta | I | Registro de horas del equipo al cierre del proyecto dentro del rango definido. |
 | PR-03 | El proyecto debe ejecutarse sin incurrir en costos de infraestructura de terceros (presupuesto de $0 en infraestructura comercial). | INT-01 | Alta | I | No se registran gastos de infraestructura comercial al cierre del proyecto. |
 | PR-04 | El cronograma de hitos (Hito 1 a Hito 5\) debe cumplirse dentro de los períodos definidos, con un retraso acumulado no mayor al 30% del cronograma total. | INT-01, INT-04 | Alta | I | La fecha real de cada hito no excede el 30% de desviación acumulada respecto al cronograma planificado. |
 | PR-05 | La disponibilidad de horas del equipo debe planificarse considerando el calendario académico y los períodos de exámenes, con margen de flexibilidad entre los Hitos 2 y 3\. | INT-04 | Baja | I | El cronograma contempla explícitamente semanas de menor dedicación durante los períodos de exámenes. |
@@ -189,10 +189,10 @@ BioSignal es una plataforma web nueva e independiente. No sustituye software mé
 
 | ID | Descripción del Requisito | Interesado | Prioridad | Verif. | Criterio de Aceptación |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| QR-01 | El 100% de los módulos entregados deben superar las pruebas de QA con cero fallas críticas antes de la fecha límite. | INT-01, INT-04 | Alta | I | Reporte de QA del Hito 5 sin fallas críticas abiertas. |
-| QR-02 | Mantenibilidad: el código fuente y la arquitectura deben estar documentados de forma que permitan su mantenimiento por un equipo distinto al original. | INT-01 | Media | I | La documentación de arquitectura permite a un tercero identificar los módulos principales sin soporte del equipo original. |
+| QR-01 | Todos los módulos entregados deben superar las pruebas de QA con cero fallas críticas antes de la fecha límite. | INT-01, INT-04 | Alta | I | Reporte de QA del Hito 5 sin fallas críticas abiertas. |
+| QR-02 | . | INT-01 | Media | I | La documentación de arquitectura permite a un tercero identificar los módulos principales sin soporte del equipo original. |
 | QR-03 | Seguridad de datos: los datos clínicos almacenados deben cumplir con anonimización irreversible conforme a normativas éticas de salud vigentes. | INT-01, INT-02, INT-03 | Alta | A | Ningún registro almacenado permite reidentificar a un paciente, verificado mediante auditoría de datos. |
-| QR-04 | Portabilidad: la plataforma debe funcionar de manera equivalente en los tres navegadores soportados, sin diferencias funcionales perceptibles. | INT-03 | Media | T | Las pruebas cruzadas de funcionalidad no muestran diferencias entre navegadores. |
+| QR-04 | Portabilidad: la plataforma debe funcionar de manera equivalente en los navegadores modernos, sin diferencias funcionales perceptibles. | INT-03 | Media | T | Las pruebas cruzadas de funcionalidad no muestran diferencias entre navegadores. |
 | QR-05 | Eficiencia operativa: el tiempo medio de carga por archivo para los colaboradores debe ser inferior a 3 minutos. | INT-02 | Baja | T | El promedio medido en pruebas de usuario es igual o inferior a 3 minutos por archivo. |
 
 ## **9\. Clasificación y Trazabilidad**
