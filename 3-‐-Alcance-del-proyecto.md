@@ -66,13 +66,11 @@ El alcance del producto comprende las funcionalidades y características del sis
 * Aplicaciones móviles nativas o clientes de escritorio instalables (el producto se consume 100% mediante navegador web).
 * Soporte para formatos de archivo distintos a .edf.
 
-## Entregables (Producto) — Software
-- **Módulo de Gestión y Autenticación:** Backend operativo para control de acceso y carga de registros de señales con validación automática de formato (".edf") y extracción de metadatos (frecuencia, canales).
-- **Motor de Parseo de Señales:** API REST funcional para conversión y streaming web.
-- **Visor Web de Señales:** Interfaz frontend (Canvas/WebGL) con renderizado a 30 FPS y soporte multi-canal.
-- **Módulo Scribe:** Sistema funcional integrado en la interfaz para el marcado persistente de eventos en base de datos.
-- **Módulo de Exportación:** Función habilitada de descarga de archivos EDF.
-- **Catálogo Base:** Base de datos con al menos 50 conjuntos de señales biomédicas de prueba cargadas y categorizadas.
+## Entregables — Software
+- **Módulo de Autenticación:** para el control de acceso de usuarios.
+- **Modulo de Gestion de Señales**: Alta, baja y modificacion de señales.
+- **Visor Web de Señales:** Interfaz web con controles de paneo, zoom y amplitud.
+- **Módulo de Anotaciones:** Sistema para creación, edición y guardado de anotaciones clínicas sobre la onda.
 
 ### Criterios de Aceptación asociados
 - **Rendimiento y Fluidez:** El visor gráfico debe renderizar al menos 10.000 muestras por segundo, con latencia de carga inicial menor a 2 segundos y mantener un mínimo de 30 FPS sostenidos durante el desplazamiento continuo.
