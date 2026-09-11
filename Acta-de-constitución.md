@@ -176,10 +176,9 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 
 * **Criterios de Aprobación Final:**
   * Funcionamiento correcto y validado de los 4 entregables clave descritos en la Sección 8.
-  * Superación exitosa de las pruebas de QA y validación de velocidad/latencia en el visor web (Hito 5).
-  * Presentación y entrega completa del código fuente, documentación de arquitectura y manuales de uso.
+  * Superación exitosa de las pruebas de QA.
 * **Autoridad que Otorga la Aprobación:**
-  * Representante Designado de la Universidad Nacional de Villa Mercedes (UNViMe) en conjunto con el Director del Proyecto (Mateo Tomás Astudillo).
+  * Director de la Escuela de Ingenieria y Ciencias Ambientales (EICA), Alejandro Rosas, en conjunto con el Director del Proyecto (Mateo Tomás Astudillo).
 
 ---
 
@@ -201,5 +200,5 @@ Con la firma de este documento se autoriza formalmente el inicio del proyecto **
 
 | Firma del Patrocinador | Rol | Fecha |
 | :--- | :--- | :--- |
-| **[Nombre del Representante de UNViMe]** | Representante Institucional de la UNViMe | 1 de Agosto de 2026 |
+| **Rosas, Alejandro** | Director de EICA | 1 de Agosto de 2026 |
 | **Astudillo, Mateo Tomás** | Director del Proyecto (PM) | 1 de Agosto de 2026 |
