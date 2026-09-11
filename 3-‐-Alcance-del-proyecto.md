@@ -73,11 +73,9 @@ El alcance del producto comprende las funcionalidades y características del sis
 - **Módulo de Anotaciones:** Sistema para creación, edición y guardado de anotaciones clínicas sobre la onda.
 
 ### Criterios de Aceptación asociados
-- **Rendimiento y Fluidez:** El visor gráfico debe renderizar al menos 10.000 muestras por segundo, con latencia de carga inicial menor a 2 segundos y mantener un mínimo de 30 FPS sostenidos durante el desplazamiento continuo.
-- **Usabilidad:** Al menos el 90% de los usuarios finales (Salud/Medicina) deben lograr buscar, visualizar y agregar una anotación sobre una señal en menos de 1 minuto sin soporte técnico.
-- **Eficiencia de Carga:** El tiempo medio de carga de un archivo por parte de los administradores (Bioingeniería) debe ser inferior a 3 minutos, con rechazo automático garantizado para formatos no soportados.
-- **Calidad del Software:** El 100% de los módulos debe superar la fase de pruebas (QA) sin presentar fallas críticas antes de la fecha límite. 
-- **Privacidad:** Auditoría de datos almacenados que demuestre la anonimización absoluta e irreversible del 100% de los registros clínicos cargados.
+- **Visualizador Web:** Desarrollar e implementar un visor gráfico en el navegador capaz de renderizar al menos 100 muestras en simultaneo con una latencia de carga inicial menor a 10 segundos antes del **23 de Octubre de 2026**.
+- **Gestión y Carga:** Permitir la carga y descarga exitosa de al menos 50 archivos EDF de señales biomédicas antes del **10 de Noviembre de 2026**, garantizando un tiempo medio de transferencia inferior a 3 minutos por archivo.
+- **Adopción y Satisfacción Académica: Integrar BioSignal como herramienta obligatoria en al menos 2 trabajos prácticos por cátedra en 5 asignaturas de Salud y Medicina para diciembre de 2026.**
 
 ## Supuestos (Producto)
 - Los usuarios finales dispondrán de una conexión a internet estable y utilizarán equipos con navegadores web modernos y actualizados.
