@@ -11,14 +11,13 @@
 
 ### Responsabilidad y Nivel de Autoridad del Director del Proyecto
 * **Autoridad:**
-  * Asignación y redistribución de tareas dentro del equipo de desarrollo respetando el techo estimado de horas.
-  * Toma de decisiones técnicas sobre la arquitectura web, selección de bibliotecas (ej. WFDB, Canvas/WebGL) y diseño de la API REST.
-  * Gestión directa de cambios menores en el alcance técnico que no afecten la fecha de entrega final ni incrementen costos.
+  * Asignación y redistribución de tareas dentro del equipo.
   * Punto de contacto formal para escalamiento de riesgos y coordinación con las autoridades de la UNViMe.
 * **Responsabilidad:**
-  * Garantizar la entrega de todos los módulos del proyecto antes del 27 de Noviembre de 2026.
-  * Asegurar la calidad técnica y el cumplimiento de los estándares de usabilidad requeridos por la Escuela de Ciencias de la Salud y de Medicina.
-  * Coordinar el seguimiento de hitos, control de riesgos y elaboración de la documentación del proyecto.
+  * Garantizar la entrega de todos los módulos del proyecto.
+  * Coordinar el seguimiento de hitos
+  * Coordinar control de riesgos 
+  * A cargo de la elaboración de la documentación del proyecto.
 
 ### Equipo del Proyecto
 | Nombre | Rol y Responsabilidad |
@@ -33,24 +32,20 @@
 ---
 
 ## 2. _Patrocinadores y Autorizadores_
-* **Patrocinador Institucional (Sponsor):** Universidad Nacional de Villa Mercedes (UNViMe) - [Nombre de la Autoridad Representante].
-* **Colaboradores Académicos:** Estudiantes y Docentes de la Carrera de Bioingeniería.
+* **Patrocinador Institucional (Sponsor):** Escuela de Ingeniería y Ciencias Ambientales (EICA) - [Director de escuela: Alejandro Rosas].
 
 ---
 
 ## 3. _Necesidades del Cliente_
 
-* **Necesidad del Cliente / Creador de Datos (Estudiantes y Docentes de Bioingeniería):**
+* **Necesidad del grupo de administradores de Bioingeniería:**
   * **Plataforma de carga centralizada:** Disponer de un repositorio web único para almacenar y organizar señales biomédicas fisiológicas.
-  * **Gestión ágil de metadatos:** Interfaz de administración para cargar datos del registro (frecuencia de muestreo, canales, unidades).
-  * **Validación de compatibilidad:** Verificación automática de formato ".edf" para asegurar que el visor gráfico pueda interpretarlos sin errores.
+  * **Gestión de datos:** Interfaz de administración para cargar datos del registro (frecuencia de muestreo, canales, unidades).
+  * **Compatibilidad con EDF (European Data Format):** Verificación automática de formato ".edf" para asegurar que el visor gráfico pueda interpretarlos sin errores.
 * **Necesidad del Usuario Final / Consumidor (Estudiantes y Docentes de Medicina y Salud):**
-  * **Entorno práctico sin barreras:** Acceso directo vía navegador web a señales clínicas reales para ejercitación académica.
-  * **Visualización interactiva:** Capacidad de analizar registros gráficos sin requerir la instalación de software especializado ni complementos en sus computadoras.
-  * **Anotación y análisis:** Disponer de herramientas sencillas para aplicar filtros básicos, medir intervalos y agregar marcadores sobre las ondas.
-* **Justificación General del Proyecto:**
-  * **Eliminación de la brecha de software:** Reemplazar o complementar sistemas rígidos (como LightWAVE de PhysioNet) permitiendo a la universidad gestionar su propio catálogo local de señales.
-  * **Integración interdisciplinaria:** Generar una herramienta puente entre el desarrollo técnico de bioingeniería y la docencia práctica médica en la UNViMe.
+  * **Entorno web:** Acceso directo vía navegador web a señales clínicas reales para ejercitación académica.
+  * **Visualización interactiva:** Capacidad de analizar registros gráficos.
+  * **Anotación:** Disponer de herramientas para aplicar filtros, medir intervalos y agregar marcadores sobre las ondas.
 
 ---
 
