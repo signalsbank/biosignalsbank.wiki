@@ -29,8 +29,6 @@ El alcance del proyecto abarca el ciclo completo de desarrollo de software desde
 - **Reportes de QA:** Evidencias de pruebas de estrés, rendimiento cruzado en navegadores y auditoría de privacidad.
 
 ### Criterios de Aceptación asociados
-- **Calidad del Software:** El 100% de los módulos debe superar la fase de pruebas (QA) sin presentar fallas críticas antes de la fecha límite. Funcionamiento homogéneo comprobable en Google Chrome, Mozilla Firefox y Microsoft Edge.
-- **Privacidad:** Auditoría de datos almacenados que demuestre la anonimización absoluta e irreversible del 100% de los registros clínicos cargados.
 - **Costo:** Evidencia comprobable de que el despliegue del Release 1.0 se realizó utilizando herramientas institucionales o capas gratuitas, incurriendo en $0 USD en infraestructura comercial.
 
 ## Supuestos (Proyecto)
@@ -82,6 +80,8 @@ El alcance del producto comprende las funcionalidades y características del sis
 - **Rendimiento y Fluidez:** El visor gráfico debe renderizar al menos 10.000 muestras por segundo, con latencia de carga inicial menor a 2 segundos y mantener un mínimo de 30 FPS sostenidos durante el desplazamiento continuo.
 - **Usabilidad:** Al menos el 90% de los usuarios finales (Salud/Medicina) deben lograr buscar, visualizar y agregar una anotación sobre una señal en menos de 1 minuto sin soporte técnico.
 - **Eficiencia de Carga:** El tiempo medio de carga de un archivo por parte de los administradores (Bioingeniería) debe ser inferior a 3 minutos, con rechazo automático garantizado para formatos no soportados.
+- **Calidad del Software:** El 100% de los módulos debe superar la fase de pruebas (QA) sin presentar fallas críticas antes de la fecha límite. 
+- **Privacidad:** Auditoría de datos almacenados que demuestre la anonimización absoluta e irreversible del 100% de los registros clínicos cargados.
 
 ## Supuestos (Producto)
 - Los usuarios finales dispondrán de una conexión a internet estable y utilizarán equipos con navegadores web modernos y actualizados.
