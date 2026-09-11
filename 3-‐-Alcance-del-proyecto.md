@@ -77,15 +77,15 @@ El alcance del producto comprende las funcionalidades y características del sis
 - **Gestión y Carga:** Permitir la carga y descarga exitosa de al menos 50 archivos EDF de señales biomédicas antes del **10 de Noviembre de 2026**, garantizando un tiempo medio de transferencia inferior a 3 minutos por archivo.
 - **Adopción y Satisfacción Académica: Integrar BioSignal como herramienta obligatoria en al menos 2 trabajos prácticos por cátedra en 5 asignaturas de Salud y Medicina para diciembre de 2026.**
 
-## Supuestos (Producto)
+## Supuestos
 - Los usuarios finales dispondrán de una conexión a internet estable y utilizarán equipos con navegadores web modernos y actualizados.
 
-## Exclusiones (Producto)
+## Exclusiones
 - Conexión física, integración de hardware o captura de señales biomédicas en tiempo real desde equipos médicos hospitalarios.
 - Desarrollo de módulos de diagnóstico automático, algoritmos de detección de patologías mediante Inteligencia Artificial, o sistemas orientados a la toma de decisiones médicas (el uso es estrictamente educativo/académico).
 - Desarrollo de aplicaciones móviles nativas o clientes de escritorio instalables (el uso es 100% mediante navegador web).
 
-## Restricciones (Producto)
+## Restricciones
 - **Técnicas:** El formato de entrada soportado es exclusivamente .edf (European Data Format). El sistema no admitirá plugins o extensiones adicionales en el navegador.
 - **Legales/Éticas:** Cumplimiento obligatorio de las normativas de salud referidas a la anonimización absoluta de cualquier dato vinculable a pacientes reales, imposibilitando el alojamiento de metadatos sensibles.
 
