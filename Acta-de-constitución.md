@@ -123,7 +123,6 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 2. **Modulo de Gestion de Señales**: Alta, baja y modificacion de señales.
 3. **Visor Web de Señales:** Interfaz web con controles de paneo, zoom y amplitud.
 4. **Módulo de Anotaciones:** Sistema para creación, edición y guardado de anotaciones clínicas sobre la onda.
-5. **Módulo de Exportación:** Función de descarga EDF.
 
 ---
 
