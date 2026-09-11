@@ -119,7 +119,8 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
   * Sustitución de software de procesamiento médico avanzado certificado para uso hospitalario.
 
 ### **Entregables Clave**
-1. **Módulo de Gestión y Autenticación:** para el control de acceso de usuarios y administración de señales.
+1. **Módulo de Autenticación:** para el control de acceso de usuarios.
+2. **Modulo de Gestion de Señales**: Alta, baja y modificacion de señales.
 3. **Visor Web de Señales:** Interfaz web con controles de paneo, zoom y amplitud.
 4. **Módulo de Anotaciones:** Sistema para creación, edición y guardado de anotaciones clínicas sobre la onda.
 5. **Módulo de Exportación:** Función de descarga EDF.
@@ -165,8 +166,8 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 ---
 
 ## 12. _Interesados Clave (Stakeholders)_
-1. **Patrocinador Institucional (Sponsor):** Universidad Nacional de Villa Mercedes (UNViMe) - Autoridades Directivas.
-2. **Colaboradores de Carga de Datos:** Estudiantes y Docentes de la Carrera de Bioingeniería.
+1. **Patrocinador Institucional (Sponsor):** Escuela de Ingenierica y Ciencias Ambientales (EICA) - Alejandro Rosas.
+2. **Colaboradores de Carga de Datos:** Grupo de administradores de Bioingeniería.
 3. **Usuarios Finales / Clientes Académicos:** Estudiantes y Cuerpo Docente de la Escuela de Ciencias de la Salud (ECS) y Escuela de Medicina (EM).
 4. **Equipo de Gestión y Desarrollo:** Director del Proyecto (Mateo Astudillo), Asistente de PM (Ignacio Ávila Gelbes) y Desarrolladores (Germán Herrera, Martín Mosainer, Eber Chiecher, Rocío Pereyra).
 
@@ -175,7 +176,7 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 ## 13. _Requisitos de Aprobación del Proyecto_
 
 * **Criterios de Aprobación Final:**
-  * Funcionamiento correcto y validado de los 5 entregables clave descritos en la Sección 8.
+  * Funcionamiento correcto y validado de los 4 entregables clave descritos en la Sección 8.
   * Superación exitosa de las pruebas de QA y validación de velocidad/latencia en el visor web (Hito 5).
   * Presentación y entrega completa del código fuente, documentación de arquitectura y manuales de uso.
 * **Autoridad que Otorga la Aprobación:**
