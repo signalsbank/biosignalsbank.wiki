@@ -110,21 +110,19 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 ### **Límites (Alcance)**
 * **Incluye:**
   * Módulo de administración para carga y catálogo de registros.
-  * Motor de parseo y conversión de señales biomédicas para streaming web.
   * Visualizador interactivo en navegador.
-  * Sistema de marcado y anotaciones (Scribe).
-  * Módulo de descarga/exportación de archivos en formato EDF.
+  * Sistema de marcado y anotaciones.
+  * Módulo de descarga de archivos en formato EDF.
 * **Excluye:**
   * Conexión física o captura en tiempo real desde equipamiento de hardware biomédico.
   * Módulos de diagnóstico automático, algoritmos de detección clínica o toma de decisiones médicas (uso 100% educativo).
   * Sustitución de software de procesamiento médico avanzado certificado para uso hospitalario.
 
 ### **Entregables Clave**
-1. **Módulo de Gestión y Autenticación:** Backend para el control de acceso de usuarios y administración de señales.
-2. **Motor de Parseo de Señales:** Componente capaz de procesar archivos ".edf" y servirlos vía API REST.
-3. **Visor Web de Señales:** Interfaz frontend interactiva (Canvas/WebGL) con controles de paneo, zoom y amplitud.
-4. **Módulo Scribe:** Sistema bidireccional para creación, edición y guardado de anotaciones clínicas sobre la onda.
-5. **Módulo de Exportación y Manuales:** Función de descarga EDF y entregables de documentación técnica y manuales de usuario.
+1. **Módulo de Gestión y Autenticación:** para el control de acceso de usuarios y administración de señales.
+3. **Visor Web de Señales:** Interfaz web con controles de paneo, zoom y amplitud.
+4. **Módulo de Anotaciones:** Sistema para creación, edición y guardado de anotaciones clínicas sobre la onda.
+5. **Módulo de Exportación:** Función de descarga EDF.
 
 ---
 
