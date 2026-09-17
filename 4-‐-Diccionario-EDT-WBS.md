@@ -16,9 +16,9 @@
 * **Descripción:** Documento formal que sintetiza la justificación estratégica, objetivos medibles, requisitos de alto nivel, presupuesto asignado, hitos principales y partes interesadas (*stakeholders*) del sistema de señales biomédicas.
 * **Prerequisitos:** 
 * **Actividades:**
-1. Conducir reuniones de alineación con el comité directivo y patrocinadores.
-2. Redactar el alcance preliminar, supuestos y restricciones institucionales.
-3. Revisar y formalizar la firma del documento.
+  1. Conducir reuniones de alineación con el comité directivo y patrocinadores.
+  2. Redactar el alcance preliminar, supuestos y restricciones institucionales.
+  3. Revisar y formalizar la firma del documento.
 
 
 * **Fechas:** Semanas 1 a 2 (Hito: Firma de Acta).
@@ -36,10 +36,10 @@
 * **Descripción:** Documento de ingeniería de requisitos bajo estándar IEEE 830 / ISO/IEC/IEEE 29148 que detalla las necesidades técnicas para el manejo de registros biomédicos (ECG, EEG, EMG), formatos de archivo, seguridad, rendimiento y normativas de confidencialidad de datos de salud.
 * **Prerequisitos:** 1.1.1 Acta de constitución del proyecto aprobada.
 * **Actividades:**
-1. Entrevistar a investigadores, personal médico y administradores de datos.
-2. Determinar estándares de señales a soportar (EDF, PhysioNet/WFDB, CSV, MAT).
-3. Redactar casos de uso, requisitos no funcionales y matriz de trazabilidad.
-4. Sesión formal de validación y aprobación de requerimientos.
+   1. Entrevistar a investigadores, personal médico y administradores de datos.
+   2. Determinar estándares de señales a soportar (EDF, PhysioNet/WFDB, CSV, MAT).
+   3. Redactar casos de uso, requisitos no funcionales y matriz de trazabilidad.
+   4. Sesión formal de validación y aprobación de requerimientos.
 
 
 * **Fechas:** Semanas 2 a 4.
@@ -57,9 +57,9 @@
 * **Descripción:** Compendio de planes subsidiarios que consolidan la línea base del alcance (EDT/WBS y diccionario), cronograma maestro, estimación de costos, plan de gestión de calidad, plan de comunicaciones y matriz de gestión de riesgos.
 * **Prerequisitos:** 1.1.1 Acta de constitución y 1.1.2 Especificación de requisitos.
 * **Actividades:**
-1. Estructurar el cronograma con dependencias y ruta crítica.
-2. Estimar costos de infraestructura y personal.
-3. Definir matrices de riesgos, aseguramiento de la calidad y planes de contingencia.
+   1. Estructurar el cronograma con dependencias y ruta crítica.
+   2. Estimar costos de infraestructura y personal.
+   3. Definir matrices de riesgos, aseguramiento de la calidad y planes de contingencia.
 
 
 * **Fechas:** Semanas 4 a 5.
@@ -77,9 +77,9 @@
 * **Descripción:** Informes ejecutivos y operativos emitidos periódicamente que reflejan el avance porcentual, estado de hitos, desempeño del cronograma (SPI), control presupuestal (CPI), riesgos materializados y cambios aprobados.
 * **Prerequisitos:** 1.1.3 Plan para la dirección del proyecto aprobado.
 * **Actividades:**
-1. Recopilar métricas de progreso de las tareas del equipo de trabajo.
-2. Realizar reuniones quincenales de seguimiento de estado.
-3. Emitir y distribuir el reporte ejecutivo a los *stakeholders*.
+   1. Recopilar métricas de progreso de las tareas del equipo de trabajo.
+   2. Realizar reuniones quincenales de seguimiento de estado.
+   3. Emitir y distribuir el reporte ejecutivo a los *stakeholders*.
 
 
 * **Fechas:** Semanas 2 a 24 (Emisión quincenal recurrente).
@@ -97,9 +97,9 @@
 * **Descripción:** Documento de terminación que formaliza la aceptación final de todos los entregables, documenta las lecciones aprendidas del desarrollo del banco de señales, evalúa los resultados y transfiere el sistema al equipo de mantenimiento.
 * **Prerequisitos:** 1.5 Sistema desplegado en producción y 1.4.2 Pruebas de aceptación concluidas.
 * **Actividades:**
-1. Verificar el cumplimiento de todos los criterios de aceptación del contrato.
-2. Documentar las lecciones aprendidas con el equipo de trabajo.
-3. Elaborar y firmar el acta final de entrega y finiquito.
+   1. Verificar el cumplimiento de todos los criterios de aceptación del contrato.
+   2. Documentar las lecciones aprendidas con el equipo de trabajo.
+   3. Elaborar y firmar el acta final de entrega y finiquito.
 
 
 * **Fechas:** Semana 24 (Cierre del proyecto).
@@ -119,10 +119,10 @@
 * **Descripción:** Aprovisionamiento y configuración de máquinas virtuales/contenedores, repositorios de objetos (S3/MinIO) para archivos binarios de señales, y base de datos relacional/híbrida (PostgreSQL) para indexación de metadatos clínicos con copias de respaldo y certificados TLS/SSL.
 * **Prerequisitos:** 1.1.2 Requisitos no funcionales de arquitectura y almacenamiento aprobados.
 * **Actividades:**
-1. Aprovisionar instancias cloud o servidores locales.
-2. Configurar el motor de base de datos y esquemas relacionales.
-3. Habilitar almacenamiento masivo para señales crudas (*raw data*).
-4. Configurar reglas de firewall, puertos seguros y políticas de cifrado en reposo.
+   1. Aprovisionar instancias cloud o servidores locales.
+   2. Configurar el motor de base de datos y esquemas relacionales.
+   3. Habilitar almacenamiento masivo para señales crudas (*raw data*).
+   4. Configurar reglas de firewall, puertos seguros y políticas de cifrado en reposo.
 
 
 * **Fechas:** Semanas 5 a 7.
@@ -140,9 +140,9 @@
 * **Descripción:** Implementación de pipelines de CI/CD (Integración y Despliegue Continuo), entornos de desarrollo local dockerizados y un ambiente de *staging/QA* que simule producción con datos sintéticos o anonimizados de señales.
 * **Prerequisitos:** 1.2.1 Servidores y base de datos configurados.
 * **Actividades:**
-1. Crear imágenes base de Docker para frontend, backend y procesamiento matemático.
-2. Configurar repositorios de código y pipelines de integración continua.
-3. Cargar set de señales biomédicas de prueba anonimizadas en el entorno de pruebas.
+   1. Crear imágenes base de Docker para frontend, backend y procesamiento matemático.
+   2. Configurar repositorios de código y pipelines de integración continua.
+   3. Cargar set de señales biomédicas de prueba anonimizadas en el entorno de pruebas.
 
 
 * **Fechas:** Semanas 6 a 8.
@@ -164,9 +164,9 @@
 * **Descripción:** Pantalla responsiva de autenticación que valida usuario y contraseña contra el servicio de identidad, emite tokens de sesión seguros (JWT/OAuth2) e implementa mecanismos de protección contra ataques de fuerza bruta.
 * **Prerequisitos:** 1.2.2 Entornos de desarrollo y pruebas disponibles.
 * **Actividades:**
-1. Diseñar la interfaz de usuario UI/UX según lineamientos de accesibilidad.
-2. Desarrollar componentes frontend y consumir endpoints de autenticación.
-3. Implementar bloqueo temporal de cuenta tras múltiples intentos fallidos.
+   1. Diseñar la interfaz de usuario UI/UX según lineamientos de accesibilidad.
+   2. Desarrollar componentes frontend y consumir endpoints de autenticación.
+   3. Implementar bloqueo temporal de cuenta tras múltiples intentos fallidos.
 
 
 * **Fechas:** Semanas 8 a 9.
@@ -184,9 +184,9 @@
 * **Descripción:** Formulario web para captura de datos personales, filiación académica/institucional y credenciales deseadas, con verificación de correo electrónico (*double opt-in*) y validación de políticas de contraseñas complejas.
 * **Prerequisitos:** 1.2.2 Entornos operativos y 1.3.1.1 Componentes base de autenticación.
 * **Actividades:**
-1. Diseñar el formulario con validación de campos en tiempo real.
-2. Integrar pasarela/servicio de envío de correos con enlaces de activación temporal.
-3. Implementar mecanismo de protección contra registros masivos automatizados (Captcha).
+   1. Diseñar el formulario con validación de campos en tiempo real.
+   2. Integrar pasarela/servicio de envío de correos con enlaces de activación temporal.
+   3. Implementar mecanismo de protección contra registros masivos automatizados (Captcha).
 
 
 * **Fechas:** Semanas 9 a 10.
@@ -204,9 +204,9 @@
 * **Descripción:** Flujo de recuperación compuesto por solicitud mediante correo registrado, generación de token único de un solo uso con expiración y formulario de cambio de clave.
 * **Prerequisitos:** 1.3.1.1 y 1.3.1.2 completados.
 * **Actividades:**
-1. Construir la vista de solicitud de restablecimiento y vista de nueva clave.
-2. Desarrollar servicio backend de generación e invalidación de tokens seguros.
-3. Auditar eventos de restablecimiento en los logs de seguridad.
+   1. Construir la vista de solicitud de restablecimiento y vista de nueva clave.
+   2. Desarrollar servicio backend de generación e invalidación de tokens seguros.
+   3. Auditar eventos de restablecimiento en los logs de seguridad.
 
 
 * **Fechas:** Semanas 10 a 11.
@@ -224,9 +224,9 @@
 * **Descripción:** Mecanismo de autorización granular que define y aplica permisos para roles: Administrador, Investigador Clínico, Usuario Estándar y Auditor, asegurando que sólo personal acreditado acceda a datos sensibles.
 * **Prerequisitos:** 1.3.1.1 Interfaz de inicio de sesión terminada.
 * **Actividades:**
-1. Diseñar la matriz de roles y permisos granulares.
-2. Implementar middlewares de control de acceso a nivel de API backend y directivas en frontend.
-3. Construir panel de asignación de roles exclusivo para administradores.
+   1. Diseñar la matriz de roles y permisos granulares.
+   2. Implementar middlewares de control de acceso a nivel de API backend y directivas en frontend.
+   3. Construir panel de asignación de roles exclusivo para administradores.
 
 
 * **Fechas:** Semanas 10 a 12.
@@ -246,9 +246,9 @@
 * **Descripción:** Componente web de carga de archivos (con soporte de arrastrar y soltar) conectado a un motor de procesamiento que valida la integridad del archivo, detecta el formato (EDF, CSV, PhysioNet, etc.), extrae canales, frecuencia de muestreo y duración, y almacena el archivo binario y sus metadatos.
 * **Prerequisitos:** 1.2.1 Almacenamiento configurado y 1.3.1.4 Control de roles operativo.
 * **Actividades:**
-1. Construir la interfaz de carga con barra de progreso y soporte para subidas de gran tamaño.
-2. Desarrollar el *parser* de cabeceras de señales para extracción de canales y frecuencias.
-3. Implementar verificación de integridad mediante hash criptográfico (SHA-256).
+   1. Construir la interfaz de carga con barra de progreso y soporte para subidas de gran tamaño.
+   2. Desarrollar el *parser* de cabeceras de señales para extracción de canales y frecuencias.
+   3. Implementar verificación de integridad mediante hash criptográfico (SHA-256).
 
 
 * **Fechas:** Semanas 11 a 14.
@@ -266,9 +266,9 @@
 * **Descripción:** Interfaz administrativa que permite a los investigadores autorizados modificar datos contextuales de las señales (edad del paciente, diagnóstico según CIE-10/SNOMED, derivaciones utilizadas, medicamentos o eventos marcadores), registrando auditoría de cada modificación.
 * **Prerequisitos:** 1.3.2.1 Formulario y procesador de carga funcional.
 * **Actividades:**
-1. Diseñar el formulario dinámico de edición de metadatos clínicos y experimentales.
-2. Desarrollar la lógica de actualización en base de datos con control de concurrencia optimista.
-3. Implementar un registro de historial de cambios (*audit trail*).
+   1. Diseñar el formulario dinámico de edición de metadatos clínicos y experimentales.
+   2. Desarrollar la lógica de actualización en base de datos con control de concurrencia optimista.
+   3. Implementar un registro de historial de cambios (*audit trail*).
 
 
 * **Fechas:** Semanas 13 a 15.
@@ -286,9 +286,9 @@
 * **Descripción:** Lógica de software que implementa la desactivación de registros mediante banderas de estado (`is_deleted = true`, fecha y motivo), excluyéndolos de las búsquedas habituales pero permitiendo su eventual auditoría o restauración por administradores.
 * **Prerequisitos:** 1.3.2.1 Formulario de alta y 1.3.1.4 Roles de usuario configurados.
 * **Actividades:**
-1. Implementar bandera de baja lógica en los modelos de datos y repositorios.
-2. Ajustar consultas del sistema para omitir registros con estado de baja lógica de forma predeterminada.
-3. Desarrollar vista de papelera/recuperación exclusiva para superusuarios.
+   1. Implementar bandera de baja lógica en los modelos de datos y repositorios.
+   2. Ajustar consultas del sistema para omitir registros con estado de baja lógica de forma predeterminada.
+   3. Desarrollar vista de papelera/recuperación exclusiva para superusuarios.
 
 
 * **Fechas:** Semanas 14 a 15.
@@ -308,9 +308,9 @@
 * **Descripción:** Mecanismo de consulta avanzada que indexa metadatos y permite filtrar registros biomédicos por tipo de señal (ECG, EEG, EMG), patología asociada, edad, género, frecuencia de muestreo, cantidad de derivaciones y fecha de captura.
 * **Prerequisitos:** 1.3.2.1 y 1.3.2.2 completados con datos indexados.
 * **Actividades:**
-1. Crear índices compuestos y de texto completo en la base de datos.
-2. Diseñar la barra de búsqueda y el panel de filtros facetados en el frontend.
-3. Implementar paginación optimizada en backend.
+   1. Crear índices compuestos y de texto completo en la base de datos.
+   2. Diseñar la barra de búsqueda y el panel de filtros facetados en el frontend.
+   3. Implementar paginación optimizada en backend.
 
 
 * **Fechas:** Semanas 15 a 17.
@@ -328,9 +328,9 @@
 * **Descripción:** Componente web de alto rendimiento basado en Canvas/WebGL que permite visualizar múltiples canales simultáneos, realizar acercamientos (*zoom in/out*), paneos temporales, ajuste de amplitud y colocación de marcadores/calipers para mediciones de intervalos (como complejos QRS o trenes de pulsos).
 * **Prerequisitos:** 1.3.2.1 Procesador de señales y 1.3.3.1 Motor de búsqueda listos.
 * **Actividades:**
-1. Implementar algoritmo de submuestreo visual (LTTB - *Largest-Triangle-Three-Buckets*) para reducir la carga de puntos sin alterar la morfología de la señal.
-2. Desarrollar el visor gráfico interactivo con soporte multicanal sincronizado.
-3. Incorporar herramientas interactivas de medición de amplitud y tiempo sobre la gráfica.
+   1. Implementar algoritmo de submuestreo visual (LTTB - *Largest-Triangle-Three-Buckets*) para reducir la carga de puntos sin alterar la morfología de la señal.
+   2. Desarrollar el visor gráfico interactivo con soporte multicanal sincronizado.
+   3. Incorporar herramientas interactivas de medición de amplitud y tiempo sobre la gráfica.
 
 
 * **Fechas:** Semanas 16 a 19.
@@ -348,9 +348,9 @@
 * **Descripción:** Servicio de empaquetado y conversión que permite exportar registros seleccionados en formatos universales (CSV, JSON, EDF y MATLAB `.mat`), acompañados de un archivo complementario con los metadatos clínicos y descriptores técnicos.
 * **Prerequisitos:** 1.3.3.1 Motor de búsqueda y 1.3.2.1 Procesador de señales.
 * **Actividades:**
-1. Desarrollar módulos backend para la conversión al vuelo entre formatos de señales.
-2. Implementar compresión de archivos por lotes (ZIP).
-3. Integrar registro de descargas en la bitácora de auditoría.
+   1. Desarrollar módulos backend para la conversión al vuelo entre formatos de señales.
+   2. Implementar compresión de archivos por lotes (ZIP).
+   3. Integrar registro de descargas en la bitácora de auditoría.
 
 
 * **Fechas:** Semanas 18 a 20.
@@ -370,9 +370,9 @@
 * **Descripción:** Informe técnico que documenta el diseño, ejecución y resultados de las baterías de pruebas automatizadas sobre la lógica de negocio: algoritmos de procesamiento de señales, validadores de formatos, parseo de metadatos y reglas de negocio del RBAC.
 * **Prerequisitos:** Módulos de desarrollo de la sección 1.3 implementados.
 * **Actividades:**
-1. Redactar suites de pruebas unitarias con frameworks estándar (PyTest / Jest / JUnit).
-2. Ejecutar análisis de cobertura de código (*code coverage*).
-3. Consolidar métricas y generar el reporte formal de ejecución.
+   1. Redactar suites de pruebas unitarias con frameworks estándar (PyTest / Jest / JUnit).
+   2. Ejecutar análisis de cobertura de código (*code coverage*).
+   3. Consolidar métricas y generar el reporte formal de ejecución.
 
 
 * **Fechas:** Semanas 19 a 21.
@@ -390,10 +390,10 @@
 * **Descripción:** Informe que certifica la ejecución de pruebas extremo a extremo (E2E), pruebas de estrés y rendimiento, y las pruebas de aceptación de usuario (UAT) realizadas directamente por un grupo de prueba conformado por médicos e investigadores.
 * **Prerequisitos:** 1.4.1 Reporte de pruebas unitarias aprobado y despliegue en entorno de pruebas (1.2.2).
 * **Actividades:**
-1. Ejecutar pruebas automatizadas de integración de API y base de datos.
-2. Conducir pruebas de carga para evaluar la respuesta ante múltiples solicitudes de renderizado.
-3. Coordinar sesiones UAT con médicos e investigadores documentando incidencias.
-4. Redactar el reporte final de hallazgos y cierre de observaciones.
+   1. Ejecutar pruebas automatizadas de integración de API y base de datos.
+   2. Conducir pruebas de carga para evaluar la respuesta ante múltiples solicitudes de renderizado.
+   3. Coordinar sesiones UAT con médicos e investigadores documentando incidencias.
+   4. Redactar el reporte final de hallazgos y cierre de observaciones.
 
 
 * **Fechas:** Semanas 21 a 23.
@@ -413,10 +413,10 @@
 * **Descripción:** Ejecución de la puesta en producción en la infraestructura final, que incluye la migración de bases de datos, verificación de dominios, instalación de certificados de seguridad, configuración de copias de seguridad automáticas, monitoreo de disponibilidad y ejecución de pruebas de humo (*smoke testing*).
 * **Prerequisitos:** 1.2.1 Infraestructura productiva lista y 1.4.2 Pruebas de aceptación formalmente aprobadas.
 * **Actividades:**
-1. Ejecutar el pipeline de despliegue a producción de la versión final estable (*release candidate*).
-2. Ejecutar scripts de inicialización y migración definitiva de datos.
-3. Verificar políticas de seguridad, encabezados HTTP y certificados SSL.
-4. Realizar prueba de humo de todos los flujos clave (ingreso, carga, búsqueda, renderizado y descarga).
+   1. Ejecutar el pipeline de despliegue a producción de la versión final estable (*release candidate*).
+   2. Ejecutar scripts de inicialización y migración definitiva de datos.
+   3. Verificar políticas de seguridad, encabezados HTTP y certificados SSL.
+   4. Realizar prueba de humo de todos los flujos clave (ingreso, carga, búsqueda, renderizado y descarga).
 
 
 * **Fechas:** Semanas 23 a 24 (Hito: Puesta en Producción).
