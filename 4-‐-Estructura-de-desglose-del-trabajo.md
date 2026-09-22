@@ -35,17 +35,9 @@ flowchart LR
 
     %% Nivel 1.x
     R --> N1_1["1.1 Gestión del Proyecto"]
-    click N1_1 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-11"
-    
     R --> N1_2["1.2 Infraestructura y Entorno"]
-    click N1_2 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-12"
-    
     R --> N1_3["1.3 Software: Banco de Señales"]
-    click N1_3 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-13"
-    
     R --> N1_4["1.4 Aseguramiento de Calidad"]
-    click N1_4 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-14"
-    
     R --> N1_5["1.5 Sistema desplegado en ambiente de producción"]
     click N1_5 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-15"
 
@@ -74,13 +66,8 @@ flowchart LR
 
     %% Nivel 1.3.x
     N1_3 --> N1_3_1["1.3.1 Módulo de autenticación y seguridad"]
-    click N1_3_1 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-131"
-    
     N1_3 --> N1_3_2["1.3.2 Módulo de gestión de señales"]
-    click N1_3_2 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-132"
-    
     N1_3 --> N1_3_3["1.3.3 Módulo de consulta y visualización"]
-    click N1_3_3 "https://github.com/signalsbank/biosignalsbank/wiki/4.1-%E2%80%90-Diccionario-del-EDT#paquete-de-trabajo-133"
 
     %% Nivel 1.3.1.x
     N1_3_1 --> N1_3_1_1["1.3.1.1 Interfaz de inicio de sesión"]
