@@ -1,9 +1,7 @@
 # **Acta de Constitución del Proyecto**
 **Nombre del Proyecto:** Banco de Señales Biomédicas ("BioSignal")
 
----
-
-## 1. _Director del Proyecto y Equipo del Proyecto_
+## 1. Director del Proyecto y Equipo del Proyecto
 
 ### Director y Asistente del Proyecto
 * **Director del Proyecto:** Astudillo, Mateo Tomás
@@ -29,15 +27,10 @@
 | **Chiecher, Eber Blas** | Desarrollador Backend / Infraestructura |
 | **Pereyra, Rocío** | Desarrolladora Frontend |
 
----
+## 2. Patrocinadores y Autorizadores
+* **Patrocinador Institucional (Sponsor):** Escuela de Ingeniería y Ciencias Ambientales (EICA) - (Director de escuela: Alejandro Rosas).
 
-## 2. _Patrocinadores y Autorizadores_
-* **Patrocinador Institucional (Sponsor):** Escuela de Ingeniería y Ciencias Ambientales (EICA) - [Director de escuela: Alejandro Rosas].
-
----
-
-## 3. _Necesidades del Cliente_
-
+## 3. Necesidades del Cliente
 * **Necesidad del grupo de administradores de Bioingeniería:**
   * **Plataforma de carga centralizada:** Disponer de un repositorio web único para almacenar y organizar señales biomédicas fisiológicas.
   * **Gestión de datos:** Interfaz de administración para cargar datos del registro (frecuencia de muestreo, canales, unidades).
@@ -45,12 +38,8 @@
 * **Necesidad del Usuario Final / Consumidor (Estudiantes y Docentes de Medicina y Salud):**
   * **Entorno web:** Acceso directo vía navegador web a señales clínicas reales para ejercitación académica.
   * **Visualización interactiva:** Capacidad de analizar registros gráficos.
-  * **Anotación:** Disponer de herramientas para aplicar filtros, medir intervalos y agregar marcadores sobre las ondas.
 
----
-
-## 4. _Restricciones del Proyecto_
-
+## 4. Restricciones del Proyecto
 * **Restricciones de Tiempo y Calendario:**
   * El proyecto debe finalizar el **27 de Noviembre de 2026** para adaptarse al cierre del calendario académico lectivo.
 * **Restricciones Económicas y de Recursos:**
@@ -61,14 +50,10 @@
 * **Restricciones Legales:**
   * Anonimización absoluta e irreversible de cualquier dato personal o clínico de pacientes reales en cumplimiento con normativas éticas de salud.
 
----
-
-## 5. _Propósito del Proyecto_
+## 5. Propósito del Proyecto
 Desarrollar e implementar una plataforma web centralizada para la carga, gestión, visualización interactiva y análisis académico de señales biomédicas en la Universidad Nacional de Villa Mercedes (UNViMe).
 
----
-
-## 6. _Objetivos Medibles del Proyecto y Criterios de Éxito_
+## 6. Objetivos Medibles del Proyecto y Criterios de Éxito
 
 ### Objetivos Medibles (Criterios SMART)
 * **Objetivo 1 (Visualizador Web):** Desarrollar e implementar un visor gráfico en el navegador capaz de renderizar al menos 100 muestras en simultaneo con una latencia de carga inicial menor a 10 segundos antes del **23 de Octubre de 2026**.
@@ -76,7 +61,6 @@ Desarrollar e implementar una plataforma web centralizada para la carga, gestió
 * **Objetivo 3 (Adopción y Satisfacción Académica): Integrar BioSignal como herramienta obligatoria en al menos 2 trabajos prácticos por cátedra en 5 asignaturas de Salud y Medicina para diciembre de 2026.**
 
 ### Criterios de Éxito por Parte Interesada (Stakeholder)
-
 | Parte Interesada | Criterio de Éxito Específico |
 | :--- | :--- |
 | **1. Patrocinador (EICA / Autoridades)** | Despliegue del sistema funcional antes del 27 de Noviembre de 2026 con $0 USD de costo recurrente extra en infraestructura. |
@@ -84,10 +68,7 @@ Desarrollar e implementar una plataforma web centralizada para la carga, gestió
 | **3. Clientes / Usuarios Finales (Escuela de Ciencias de la Salud y Medicina)** | Que al menos 50 estudiantes o docentes puedan buscar, visualizar y realizar anotaciones en las señales en menos de 10 minutos sin requerir soporte técnico ni software adicional. |
 | **4. Equipo de Desarrollo del Proyecto (PM y Devs)** | Concluir el alcance planificado dentro del rango de 260 a 360 horas de trabajo. |
 
----
-
-## 7. _Requisitos de Alto Nivel_ (REVISAR ANTES EL DOCUMENTO DE REQUISITOS)
-
+## 7. Requisitos de Alto Nivel (REVISAR ANTES EL DOCUMENTO DE REQUISITOS)
 * **Requisitos Funcionales (RF):**
   * **RF-01 (Autenticación y Roles):** Sistema de control de acceso diferenciando roles (Administrador/Bioingeniería vs. Estudiante/Docente de Salud).
   * **RF-02 (Ingesta y Parseo):** Módulo de carga de archivos biomédicos en formato ".edf" con extracción automática de frecuencia de muestreo y número de canales.
@@ -100,9 +81,7 @@ Desarrollar e implementar una plataforma web centralizada para la carga, gestió
   * **RNF-03 (Compatibilidad):** Compatibilidad garantizada en las últimas versiones de Google Chrome, Mozilla Firefox y Microsoft Edge.
   * **RNF-04 (Privacidad):** Garantía estricta de anonimización de datos médicos previo al almacenamiento definitivo.
 
----
-
-## 8. _Descripción, Límites y Entregables Claves_
+## 8. Descripción, Límites y Entregables Claves
 
 ### **Descripción**
 El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la carga, gestión y visualización de bancos de señales biomédicas. El sistema permitirá a los Estudiantes de Bioingeniería (EB) cargar señales propias en formato ".edf" para que la Escuela de Ciencias de la Salud (ECS) y la Escuela de Medicina (EM) las utilicen interactivamente con fines didácticos, superando la limitación del sistema LightWAVE de PhysioNet que no permite la carga personalizada de registros.
@@ -122,12 +101,8 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 1. **Módulo de Autenticación:** para el control de acceso de usuarios.
 2. **Modulo de Gestion de Señales**: Alta, baja y modificacion de señales.
 3. **Visor Web de Señales:** Interfaz web con controles de paneo, zoom y amplitud.
-4. **Módulo de Anotaciones:** Sistema para creación, edición y guardado de anotaciones clínicas sobre la onda.
 
----
-
-## 9. _Riesgos, Supuestos y Dependencias_
-
+## 9. Riesgos, Supuestos y Dependencias
 * **Supuestos:**
   * Los usuarios finales disponen de conexión a internet estable y dispositivos con navegadores web modernos.
   * El grupo de administradores de Bioingeniería proveerán archivos de señal biomédica de prueba debidamente anonimizados de manera oportuna.
@@ -140,50 +115,36 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
   * **R2 (Rendimiento del visualizador):** Latencia o congelamiento del navegador al graficar registros muy extensos. *Mitigación:* Utilizar parseo por bloques (chunking) y renderizado acelerado con HTML5 Canvas/WebGL.
   * **R3 (Disponibilidad del equipo):** Reducción de horas de desarrollo durante períodos de exámenes. *Mitigación:* Planificar un margen de flexibilidad en el cronograma entre los Hitos 2 y 3.
 
----
+## 10. Cronograma de Hitos
+1. Aprobación del Acta de constitución
+2. Documento de requisitos aprobado 
+3. Módulo de autenticación listo
+4. Módulo de gestión de señales listo
+5. Visualizador de señales listo
+6. Despliegue
+7. Aprobación del Acta de cierre
 
-## 10. _Cronograma de Hitos_
-
-| Hito | Período | Esfuerzo Est. | Entregable Clave |
-| :--- | :--- | :--- | :--- |
-| **Hito 1: Arquitectura Base** | 01/Ago - 14/Ago | ~35 hs | Entorno de desarrollo, repositorio inicial y prueba de concepto de lectura de señales vía consola mediante librería WFDB (Wave Form Data Base). |
-| **Hito 2: Desarrollo del Motor Backend** | 15/Ago - 11/Sep | ~80 hs | API REST completa para conversión y streaming de muestras biomédicas en formato JSON con metadatos. |
-| **Hito 3: Visor Frontend de Señales** | 12/Sep - 23/Oct | ~120 hs | Interfaz web interactiva funcional con renderizado (Canvas/WebGL), controles de zoom, paneo y amplitud. |
-| **Hito 4: Módulo Anotaciones** | 24/Oct - 10/Nov | ~35 hs | Módulo de lectura/escritura de marcadores de eventos fisiológicos persistentes en base de datos. |
-| **Hito 5: QA, Optimización y Entrega Final** | 11/Nov - 27/Nov | ~40 hs | Pruebas de estrés, corrección de bugs, despliegue en servidor de producción (Release 1.0) y entrega de documentación. |
-
----
-
-## 11. _Estimación de Costos y Recursos_
+## 11. Estimación de Costos y Recursos
 
 ### **Presupuesto Financiero y Sostenibilidad**
 * **Costo Directo del Proyecto:** $0 USD.
 * **Infraestructura:** Esquema $0 costo recurrente mediante utilización de servidores UNViMe / cuentas gratuitas de despliegue cloud (Vercel/Render).
 * **Derechos de publicidad:** El equipo de desarrollo se queda con las ganancias generadas por la publicidad del sistema.
 
-
----
-
-## 12. _Interesados Clave (Stakeholders)_
+## 12. Interesados Clave (Stakeholders)
 1. **Patrocinador Institucional (Sponsor):** Escuela de Ingenierica y Ciencias Ambientales (EICA) - Alejandro Rosas.
 2. **Colaboradores de Carga de Datos:** Grupo de administradores de Bioingeniería.
 3. **Usuarios Finales / Clientes Académicos:** Estudiantes y Cuerpo Docente de la Escuela de Ciencias de la Salud (ECS) y Escuela de Medicina (EM).
 4. **Equipo de Gestión y Desarrollo:** Director del Proyecto (Mateo Astudillo), Asistente de PM (Ignacio Ávila Gelbes) y Desarrolladores (Germán Herrera, Martín Mosainer, Eber Chiecher, Rocío Pereyra).
 
----
-
-## 13. _Requisitos de Aprobación del Proyecto_
-
+## 13. Requisitos de Aprobación del Proyecto
 * **Criterios de Aprobación Final:**
   * Funcionamiento correcto y validado de los 4 entregables clave descritos en la Sección 8.
   * Superación exitosa de las pruebas de QA.
 * **Autoridad que Otorga la Aprobación:**
   * Director de la Escuela de Ingenieria y Ciencias Ambientales (EICA), Alejandro Rosas, en conjunto con el Director del Proyecto (Mateo Tomás Astudillo).
 
----
-
-## 14. _Criterios de Salida y Cierre del Proyecto_
-
+## 14. Criterios de Salida y Cierre del Proyecto
 * **Cierre Normal / Exitoso:**
   * Despliegue completado de la versión Release 1.0 en el entorno de producción de la universidad antes del 27 de Noviembre de 2026.
   * Firma formal del Acta de Cierre por parte del Patrocinador y el Director del Proyecto.
@@ -191,14 +152,3 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
   * Imposibilidad técnica no solucionable para renderizar registros biomédicos en el navegador web respetando los estándares de tiempo y rendimiento.
   * Suspensión institucional del proyecto por parte de la UNViMe.
   * Falta prolongada e insuperable de disponibilidad de datos iniciales o infraestructura de servidores que impida la ejecución del proyecto con un retraso superior al 30% del cronograma total.
-
----
-
-## 15. _Aprobación del Acta de Constitución_
-
-Con la firma de este documento se autoriza formalmente el inicio del proyecto **BioSignal** y se otorga al Director del Proyecto la autoridad para aplicar los recursos organizacionales asignados a las actividades del mismo.
-
-| Firma del Patrocinador | Rol | Fecha |
-| :--- | :--- | :--- |
-| **Rosas, Alejandro** | Director de EICA | 1 de Agosto de 2026 |
-| **Astudillo, Mateo Tomás** | Director del Proyecto (PM) | 1 de Agosto de 2026 |
